@@ -158,6 +158,13 @@
   .case-stats strong,.result-row strong,.filter-count{font-variant-numeric:tabular-nums}
   .field input:focus,.field select:focus,.field textarea:focus{outline:none}
   .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--accent-ink);outline-offset:1px}
+
+  /* motion: one entrance at the top of the page only */
+  .reveal:not(header .reveal){opacity:1;transform:none;transition:none}
+
+  /* comfortable tap targets */
+  .menu-btn{min-width:44px;min-height:44px}
+  .svc-cta,.link-arrow,.contact-meta a{min-height:44px;display:inline-flex;align-items:center}
 </style>
 </head>
 <body>
