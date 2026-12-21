@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gera Guerrero · Resume</title>
 <meta name="description" content="Resume of Geraldine 'Gera' Guerrero, UI/UX and graphic designer based in Baler, Aurora, Philippines.">
@@ -133,22 +134,40 @@
   .foot-brand .logo-mark{filter:brightness(0) invert(1)}
   .foot-brand p{font-size:14px;color:rgba(255,255,255,.82);line-height:1.55}
   .foot-links{display:flex;gap:64px}
-  .foot-col h5{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:16px}
+  .foot-col .foot-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:16px}
   .foot-col a{display:block;font-size:14px;color:#fff;opacity:.88;margin-bottom:11px;transition:opacity .2s}
   .foot-col a:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
   .foot-wordmark{font-family:var(--sans);font-weight:800;font-size:clamp(2.25rem,11.5vw,13rem);line-height:.9;letter-spacing:-.04em;text-transform:none;color:#fff;text-align:center;white-space:nowrap;margin:56px 0 24px;user-select:none}
   .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);font-size:13px;color:rgba(255,255,255,.82);flex-wrap:wrap;gap:10px}
 
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+  .skills-title{font-family:var(--hand);font-size:clamp(2rem,3.6vw,2.8rem);font-weight:700;line-height:1;color:var(--black);margin:8px 0 20px}
+  .skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .skill-group h3{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:12px}
+  .skill-group .skills-wrap{display:flex;flex-wrap:wrap;gap:8px}
+  @media(max-width:800px){.skill-groups{grid-template-columns:1fr}}
+
+  .skip-link{position:absolute;left:16px;top:-60px;z-index:500;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;transition:top .2s}
+  .skip-link:focus{top:12px}
+  h1,h2,h3,.sec-title,.hero-title{text-wrap:balance}
+  p{text-wrap:pretty}
+  html{-webkit-tap-highlight-color:rgba(74,122,176,.15)}
+  a,button,summary,.filter-btn{touch-action:manipulation}
+  .lightbox{overscroll-behavior:contain}
+  .case-stats strong,.result-row strong,.filter-count{font-variant-numeric:tabular-nums}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--accent-ink);outline-offset:1px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <noscript><style>#loader{display:none}</style></noscript>
 <div id="progress"></div>
 
 <nav>
   <div class="wrap nav-inner">
-    <a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
+    <a href="index.html#top" class="logo"><img width="26" height="26" src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
       <a href="index.html#top">Home</a>
       <div class="nav-dropdown">
@@ -164,6 +183,7 @@
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
   </div>
 </nav>
+<main id="main">
 
 <header class="resume-hero">
   <div class="wrap resume-hero-grid">
@@ -179,7 +199,7 @@
       </div>
     </div>
     <div class="resume-photo reveal">
-      <img src="assets/about-me/gera.png" alt="Portrait of Geraldine Guerrero">
+      <img width="1085" height="1449" src="assets/about-me/gera.png" alt="Portrait of Geraldine Guerrero">
     </div>
   </div>
 </header>
@@ -188,33 +208,14 @@
 <section id="summary">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">Summary</span>
+      <h2 class="sec-num">Summary</h2>
       <p class="resume-summary">UI/UX and graphic designer who works across screens and print. Designs e-commerce storefronts, mobile web apps, and internal dashboards at Abenson Ventures Inc., and designed OurSpace, a writing studio that 860 writers joined in its first week. Also creates brand identities, social media campaigns, event collateral, and invitations for clients in the Philippines and Australia.</p>
     </div>
-    <div class="skills-wrap reveal">
-      <span class="skill-chip">UI/UX Design</span>
-      <span class="skill-chip">Product Design</span>
-      <span class="skill-chip">Wireframing</span>
-      <span class="skill-chip">Prototyping</span>
-      <span class="skill-chip">User Flows</span>
-      <span class="skill-chip">Design Systems</span>
-      <span class="skill-chip">UX Documentation</span>
-      <span class="skill-chip">Developer Handoff</span>
-      <span class="skill-chip">E-commerce UX</span>
-      <span class="skill-chip">Mobile Web App Design</span>
-      <span class="skill-chip">Brand Identity</span>
-      <span class="skill-chip">Logo Design</span>
-      <span class="skill-chip">Social Media Design</span>
-      <span class="skill-chip">Social Media Management</span>
-      <span class="skill-chip">Editorial Layout</span>
-      <span class="skill-chip">Book Cover Design</span>
-      <span class="skill-chip">Print Design</span>
-            <span class="skill-chip">Visual Design</span>
-      <span class="skill-chip">Customer Experience</span>
-      <span class="skill-chip">Figma</span>
-      <span class="skill-chip">Photoshop</span>
-      <span class="skill-chip">Adobe InDesign</span>
-      <span class="skill-chip">Canva</span>
+    <h2 class="skills-title reveal">Skills</h2>
+    <div class="skill-groups reveal">
+      <div class="skill-group"><h3>UI/UX design</h3><div class="skills-wrap"><span class="skill-chip">UI/UX Design</span><span class="skill-chip">Product Design</span><span class="skill-chip">User Research</span><span class="skill-chip">Wireframing</span><span class="skill-chip">Prototyping</span><span class="skill-chip">User Flows</span><span class="skill-chip">Design Systems</span><span class="skill-chip">E-commerce UX</span><span class="skill-chip">Mobile Web App Design</span><span class="skill-chip">Developer Handoff</span></div></div>
+      <div class="skill-group"><h3>Graphic &amp; brand</h3><div class="skills-wrap"><span class="skill-chip">Brand Identity</span><span class="skill-chip">Logo Design</span><span class="skill-chip">Book Cover Design</span><span class="skill-chip">Editorial Layout</span><span class="skill-chip">Print Design</span><span class="skill-chip">Social Media Design</span><span class="skill-chip">Social Media Management</span></div></div>
+      <div class="skill-group"><h3>Tools</h3><div class="skills-wrap"><span class="skill-chip">Figma</span><span class="skill-chip">Photoshop</span><span class="skill-chip">Adobe InDesign</span><span class="skill-chip">Canva</span></div></div>
     </div>
   </div>
 </section>
@@ -228,14 +229,13 @@
     </div>
     <div class="timeline">
       <div class="exp reveal">
-        <div class="exp-date">Sep 2024 to Present</div>
+        <div class="exp-date">Aug 2026 to Oct 2026</div>
         <div class="exp-body">
-          <h3>UI/UX Designer</h3>
-          <p class="exp-company">Abenson Ventures Inc.</p>
+          <h3>Social Media Designer (Freelance)</h3>
+          <p class="exp-company">ICARE Families · Australia</p>
           <ul>
-            <li>Design end-to-end UI/UX for retail e-commerce storefronts, mobile web apps, and internal team tools</li>
-            <li>Designed the Google Review Automation dashboard prototype to help managers handle reviews across many stores</li>
-            <li>Redesigned product discovery, category navigation, and landing pages, including the Apple Store, Sleep Page, Why ABZ, and Project Cares pages</li>
+            <li>Designed weekly Instagram carousels, single posts, and reel covers for a family support service, on mental health, supervised visitation, and parenting programs</li>
+            <li>Created one consistent headline, color, and layout system so every post is recognizable and calm in tone for sensitive topics</li>
           </ul>
         </div>
       </div>
@@ -252,13 +252,14 @@
         </div>
       </div>
       <div class="exp reveal">
-        <div class="exp-date">Aug 2026 to Oct 2026</div>
+        <div class="exp-date">Sep 2024 to Present</div>
         <div class="exp-body">
-          <h3>Social Media Designer (Freelance)</h3>
-          <p class="exp-company">ICARE Families · Australia</p>
+          <h3>UI/UX Designer</h3>
+          <p class="exp-company">Abenson Ventures Inc.</p>
           <ul>
-            <li>Designed weekly Instagram carousels, single posts, and reel covers for a family support service, on mental health, supervised visitation, and parenting programs</li>
-            <li>Created one consistent headline, color, and layout system so every post is recognizable and calm in tone for sensitive topics</li>
+            <li>Design end-to-end UI/UX for retail e-commerce storefronts, mobile web apps, and internal team tools</li>
+            <li>Designed the Google Review Automation dashboard prototype to help managers handle reviews across many stores</li>
+            <li>Redesigned product discovery, category navigation, and landing pages, including the Apple Store, Sleep Page, Why ABZ, and Project Cares pages</li>
           </ul>
         </div>
       </div>
@@ -314,13 +315,15 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand"><a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
+      <div class="foot-brand"><a href="index.html#top" class="logo"><img width="26" height="26" src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
       <div class="foot-links">
-        <div class="foot-col"><h5>Navigate</h5><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a></div>
-        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="foot-col"><p class="foot-h">Navigate</p><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a></div>
+        <div class="foot-col"><p class="foot-h">Elsewhere</p><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
   </div>

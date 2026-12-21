@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OurSpace Case Study · Gera Guerrero, UI/UX &amp; Graphic Designer</title>
 <meta name="description" content="Case study for OurSpace, a private writing studio for Filipino storytellers. Problem, objective, research, and solution.">
@@ -115,7 +116,7 @@
   .foot-brand .logo-mark{filter:brightness(0) invert(1)}
   .foot-brand p{font-size:14px;color:rgba(255,255,255,.82);line-height:1.55}
   .foot-links{display:flex;gap:64px}
-  .foot-col h5{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:16px}
+  .foot-col .foot-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:16px}
   .foot-col a{display:block;font-size:14px;color:#fff;opacity:.88;margin-bottom:11px;transition:opacity .2s}
   .foot-col a:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
   .foot-wordmark{font-family:var(--sans);font-weight:800;font-size:clamp(2.25rem,11.5vw,13rem);line-height:.9;letter-spacing:-.04em;text-transform:none;color:#fff;text-align:center;white-space:nowrap;margin:56px 0 24px;user-select:none}
@@ -202,15 +203,27 @@
     .insight-grid,.space-grid{grid-template-columns:1fr}
   }
   @media(max-width:560px){.goal-grid,.result-row{grid-template-columns:1fr}.case-stats strong{font-size:1.6rem}}
+
+  .skip-link{position:absolute;left:16px;top:-60px;z-index:500;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;transition:top .2s}
+  .skip-link:focus{top:12px}
+  h1,h2,h3,.sec-title,.hero-title{text-wrap:balance}
+  p{text-wrap:pretty}
+  html{-webkit-tap-highlight-color:rgba(74,122,176,.15)}
+  a,button,summary,.filter-btn{touch-action:manipulation}
+  .lightbox{overscroll-behavior:contain}
+  .case-stats strong,.result-row strong,.filter-count{font-variant-numeric:tabular-nums}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--accent-ink);outline-offset:1px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <noscript><style>#loader{display:none}</style></noscript>
 <div id="progress"></div>
 
 <nav>
   <div class="nav-inner">
-    <a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
+    <a href="index.html#top" class="logo"><img width="26" height="26" src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
       <a href="index.html#top">Home</a>
       <a href="projects.html">Projects</a>
@@ -220,6 +233,7 @@
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
   </div>
 </nav>
+<main id="main">
 
 <header class="case-hero">
   <div class="wrap wide">
@@ -241,7 +255,7 @@
       <div><dt>Platform</dt><dd>Web app for mobile and desktop</dd></div>
     </dl>
 
-    <div class="case-hero-img reveal"><img src="assets/selected-projects/ourspace.webp" alt="OurSpace writing studio shown on laptop and phone" width="1600" height="1200"></div>
+    <div class="case-hero-img reveal"><img src="assets/selected-projects/ourspace.webp" alt="OurSpace writing studio shown on laptop and phone" width="1600" height="1200" fetchpriority="high"></div>
 
     <ul class="case-stats reveal" aria-label="Results">
       <li><strong>860</strong><span>writers joined in the first week</span></li>
@@ -344,12 +358,14 @@
   </div>
 </div>
 
+</main>
+
 <footer>
   <div class="foot-grid">
-    <div class="foot-brand"><a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
+    <div class="foot-brand"><a href="index.html#top" class="logo"><img width="26" height="26" src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
     <div class="foot-links">
-      <div class="foot-col"><h5>Navigate</h5><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="index.html#contact">Contact</a></div>
-      <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
+      <div class="foot-col"><p class="foot-h">Navigate</p><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="index.html#contact">Contact</a></div>
+      <div class="foot-col"><p class="foot-h">Elsewhere</p><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
   </div>
   <div class="foot-wordmark" aria-hidden="true">Create with Gera</div>
