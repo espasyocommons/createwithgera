@@ -181,6 +181,16 @@
     .lightbox-thumbs img{width:40px;height:40px}
   }
 
+  .pages-managed{margin-top:64px;padding-top:32px;border-top:1px solid var(--line)}
+  .pages-managed h3{font-size:1.35rem;font-weight:700;color:var(--black);margin-bottom:6px}
+  .pages-managed>p{font-size:15px;color:var(--grey);margin-bottom:20px}
+  .pages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .page-card{display:flex;flex-direction:column;gap:4px;padding:20px 22px;border:1px solid var(--line);border-radius:14px;transition:border-color .2s,transform .2s var(--ease)}
+  .page-card:hover{border-color:var(--accent-ink);transform:translateY(-2px)}
+  .page-card strong{font-size:16px;color:var(--black)}
+  .page-card strong::after{content:" \2197";color:var(--accent-ink);font-weight:600}
+  .page-card span{font-size:14px;color:var(--grey)}
+  @media(max-width:700px){.pages-grid{grid-template-columns:1fr}}
   /* page header, groups, filters, CTA */
   .proj-hero{padding:96px 0 32px}
   .proj-hero-title{font-family:var(--hand);font-size:clamp(3rem,7vw,5.4rem);font-weight:700;line-height:1;color:var(--black);margin-bottom:16px}
@@ -580,6 +590,15 @@
       </div>
 
       </div>
+      <div class="pages-managed reveal">
+        <h3>Facebook pages I manage</h3>
+        <p>I plan, design, and post the content for these pages.</p>
+        <div class="pages-grid">
+          <a class="page-card" href="https://www.facebook.com/ourwritingspace" target="_blank" rel="noopener"><strong>OurSpace</strong><span>Writing platform · 3.1K followers</span></a>
+          <a class="page-card" href="https://www.facebook.com/profile.php?id=61565776845102" target="_blank" rel="noopener"><strong>Guardianlovers Stories</strong><span>Author page · 2.2K followers</span></a>
+          <a class="page-card" href="https://www.facebook.com/sikataurora" target="_blank" rel="noopener"><strong>Síkat-Aurora Inc.</strong><span>Youth literacy nonprofit · Baler, Aurora</span></a>
+        </div>
+      </div>
     </div>
     <p class="proj-empty" hidden>No projects in this category yet.</p>
   </div>
@@ -657,6 +676,7 @@
         if(show)e.classList.add('in');
       });
       groups.forEach(g=>{g.hidden=!g.querySelector('.proj-entry:not([hidden])')});
+      const pm=document.querySelector('.pages-managed');if(pm)pm.hidden=!(f==='all'||f==='graphic'||f==='social-media-content');
       if(empty)empty.hidden=entries.some(e=>!e.hidden);
       subRows.forEach(r=>{r.hidden=r.dataset.parent!==parent});
       buttons.forEach(b=>{
