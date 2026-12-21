@@ -288,7 +288,7 @@
       <div class="about-text reveal">
         <span class="sec-num">01 · About Me</span>
         <h2>Designing for screens <em>and print.</em></h2>
-        <p>I'm Gera, a UI/UX and graphic designer based in Baler, Aurora. On screen, I design websites, apps, and dashboards for brands like Abenson. On paper and on the feed, I design logos, campaigns, festival collateral, and wedding invitations.</p>
+        <p>I'm Gera, a UI/UX and graphic designer based in Baler, Aurora. On screen, I design websites, apps, and dashboards, including two years of work for Abenson. On paper and on the feed, I design logos, campaigns, festival collateral, and wedding invitations.</p>
         <p>Both kinds of work start the same way: figuring out who will look at it and what they need to understand first. Then I sweat the details people never notice but always feel, like spacing, hierarchy, and type that reads well at any size.</p>
         <p>My own product, OurSpace, is a private writing studio for Filipino storytellers. I designed it from research notes to final screens, and 860 writers joined in its first week.</p>
       </div>
@@ -335,12 +335,12 @@
     </div>
     <div class="work-sub reveal"><h3>Graphic Design</h3><a href="projects.html#graphic" class="link-arrow">All graphic projects →</a></div>
     <div class="gfx-grid reveal">
-      <a class="gcard" href="projects.html#social-media-content"><span class="gcard-img"><img src="assets/graphic-designs/covers/icare-families.jpg" alt="ICARE Families Instagram post" loading="lazy" decoding="async"></span><span class="gcard-title">ICARE Families · Social Media</span></a>
-      <a class="gcard" href="projects.html#branding"><span class="gcard-img"><img src="assets/graphic-designs/covers/roebs-cup.jpg" alt="Roeb's Cup cafe branding" loading="lazy" decoding="async"></span><span class="gcard-title">Roeb's Cup · Branding</span></a>
-      <a class="gcard" href="projects.html#event-graphics"><span class="gcard-img"><img src="assets/graphic-designs/covers/baysinn.jpg" alt="Bay's Inn festival graphics" loading="lazy" decoding="async"></span><span class="gcard-title">Bay's Inn Festival · Events</span></a>
-      <a class="gcard" href="projects.html#invitations"><span class="gcard-img"><img src="assets/graphic-designs/covers/wedding.jpg" alt="Wedding invitation suite" loading="lazy" decoding="async"></span><span class="gcard-title">Wedding Invitation Suite</span></a>
-      <a class="gcard" href="projects.html#ecommerce-promotion"><span class="gcard-img"><img src="assets/graphic-designs/covers/urbantech.jpg" alt="Urbantech product ad" loading="lazy" decoding="async"></span><span class="gcard-title">Urbantech · E-commerce Ads</span></a>
-      <a class="gcard" href="projects.html#book-covers"><span class="gcard-img"><img src="assets/graphic-designs/covers/bookcovers.jpg" alt="Novel covers by guardianlovers" loading="lazy" decoding="async"></span><span class="gcard-title">Novel Covers · Typography</span></a>
+      <a class="gcard" href="projects.html#social-media-content"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-icare-families.jpg" alt="ICARE Families Instagram post" loading="lazy" decoding="async"></span><span class="gcard-title">ICARE Families · Social Media</span></a>
+      <a class="gcard" href="projects.html#branding"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-roebs-cup.jpg" alt="Roeb's Cup cafe branding" loading="lazy" decoding="async"></span><span class="gcard-title">Roeb's Cup · Branding</span></a>
+      <a class="gcard" href="projects.html#event-graphics"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-baysinn.jpg" alt="Bay's Inn festival graphics" loading="lazy" decoding="async"></span><span class="gcard-title">Bay's Inn Festival · Events</span></a>
+      <a class="gcard" href="projects.html#invitations"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-wedding.jpg" alt="Wedding invitation suite" loading="lazy" decoding="async"></span><span class="gcard-title">Wedding Invitation Suite</span></a>
+      <a class="gcard" href="projects.html#ecommerce-promotion"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-urbantech.jpg" alt="Urbantech product ad" loading="lazy" decoding="async"></span><span class="gcard-title">Urbantech · E-commerce Ads</span></a>
+      <a class="gcard" href="projects.html#book-covers"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-bookcovers.jpg" alt="Novel covers by guardianlovers" loading="lazy" decoding="async"></span><span class="gcard-title">Novel Covers · Typography</span></a>
     </div>
     <div class="work-more reveal"><a href="projects.html" class="btn btn-outline">See all projects</a></div>
   </div>
@@ -691,9 +691,17 @@
         d.message
       ].filter(Boolean);
       const mailto='mailto:guerreroghen@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(bodyLines.join('\n'));
-      window.location.href=mailto;
-      status.textContent="Opening your email app to send this. If nothing happens, email guerreroghen@gmail.com directly.";
-      status.className='form-status ok';
+      const btn=form.querySelector('[type=submit]');if(btn)btn.disabled=true;
+      status.textContent='Sending…';status.className='form-status';
+      fetch('https://formsubmit.co/ajax/guerreroghen@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify({_subject:subject,_replyto:d.email,_template:'table',_captcha:'false',message:bodyLines.join('\n')})})
+      .then(r=>r.json()).then(j=>{
+        if(!(j.success===true||j.success==='true'))throw 0;
+        form.reset();status.textContent="Thanks, your message was sent. I'll reply by email soon.";status.className='form-status ok';
+      }).catch(()=>{
+        status.textContent="Couldn't send right now, so your email app will open instead. You can also email guerreroghen@gmail.com directly.";status.className='form-status err';
+        window.location.href=mailto;
+      }).finally(()=>{if(btn)btn.disabled=false});
     });
   })();
 </script>

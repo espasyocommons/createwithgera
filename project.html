@@ -287,6 +287,16 @@
   .gp-gallery figure{margin:0}
   .gp-gallery img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);background:var(--off)}
   @media(max-width:700px){.gp-gallery{grid-template-columns:1fr}}
+  .gp-car{position:relative}
+  .gp-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:14px;border:1px solid var(--line);background:var(--off)}
+  .gp-track::-webkit-scrollbar{display:none}
+  .gp-gallery .gp-track img{flex:0 0 100%;scroll-snap-align:start;border:0;border-radius:0}
+  .gp-arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+  .gp-arrow.prev{left:10px}.gp-arrow.next{right:10px}
+  .gp-arrow:disabled{opacity:0;pointer-events:none}
+  .gp-dots{display:flex;justify-content:center;gap:6px;margin-top:10px}
+  .gp-dots span{width:7px;height:7px;border-radius:50%;background:var(--line)}
+  .gp-dots span.on{background:var(--accent)}
 </style>
 </head>
 <body>
@@ -541,7 +551,20 @@
   try{imgs=JSON.parse(m.dataset.gallery||'[]')}catch(_){}
   if(!imgs.length)imgs=[m.querySelector('img').getAttribute('src')];
   const alt=m.querySelector('img').getAttribute('alt')||title;
-  $('gpGallery').innerHTML=imgs.map((src,i)=>'<figure><img src="'+src+'" alt="'+alt.replace(/"/g,'&quot;')+' ('+(i+1)+' of '+imgs.length+')" loading="'+(i<2?'eager':'lazy')+'" decoding="async"></figure>').join('');
+  const esc=s=>s.replace(/"/g,'&quot;');
+  $('gpGallery').innerHTML=imgs.map((src,i)=>{
+    const lz=i<2?'eager':'lazy',a=esc(alt)+' ('+(i+1)+' of '+imgs.length+')';
+    if(!Array.isArray(src))return '<figure><img src="'+src+'" alt="'+a+'" loading="'+lz+'" decoding="async"></figure>';
+    return '<figure class="gp-car" aria-roledescription="carousel" aria-label="'+a+', '+src.length+' slides"><div class="gp-track" tabindex="0">'+src.map((s,j)=>'<img src="'+s+'" alt="'+a+', slide '+(j+1)+' of '+src.length+'" loading="'+(j?'lazy':lz)+'" decoding="async">').join('')+'</div><button type="button" class="gp-arrow prev" aria-label="Previous slide">‹</button><button type="button" class="gp-arrow next" aria-label="Next slide">›</button><div class="gp-dots">'+src.map((_,j)=>'<span'+(j?'':' class="on"')+'></span>').join('')+'</div></figure>';
+  }).join('');
+  document.querySelectorAll('.gp-car').forEach(c=>{
+    const t=c.querySelector('.gp-track'),dots=[...c.querySelectorAll('.gp-dots span')];
+    const go=d=>t.scrollBy({left:d*t.clientWidth,behavior:'smooth'});
+    c.querySelector('.prev').onclick=()=>go(-1);c.querySelector('.next').onclick=()=>go(1);
+    t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+    const upd=()=>{const k=Math.round(t.scrollLeft/t.clientWidth);dots.forEach((d,j)=>d.classList.toggle('on',j===k));c.querySelector('.prev').disabled=k===0;c.querySelector('.next').disabled=k===dots.length-1};
+    t.addEventListener('scroll',upd,{passive:true});upd();
+  });
 })();
 </script>
 </body>
