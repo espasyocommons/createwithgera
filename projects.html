@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gera Guerrero · All Projects</title>
-<meta name="description" content="All projects, covering problem, approach, and outcome for live digital products, client platforms, and community systems.">
+<title>Projects · Gera Guerrero, UI/UX &amp; Graphic Designer</title>
+<meta name="description" content="UI/UX and graphic design work by Gera Guerrero: websites, apps, dashboards, brand identities, logos, campaign graphics, and invitations.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +67,7 @@
   .btn-outline:hover{background:var(--accent);color:var(--white);transform:scale(1.03)}
 
   section{padding:110px 0}
-  #proj-section{padding-top:48px}
+  #proj-section{padding-top:8px}
   .sec-head{margin-bottom:60px;max-width:640px}
   .sec-num{font-family:var(--mono);font-size:12.5px;color:var(--accent);margin-bottom:16px;display:block}
   .sec-title{font-family:var(--hand);font-size:clamp(1.75rem,6vw,4.8rem);font-weight:700;line-height:1;letter-spacing:0;color:var(--black);margin-bottom:16px;white-space:nowrap;max-width:none}
@@ -77,7 +77,7 @@
   .reveal.in{opacity:1;transform:none}
 
 
-  .proj-filters{display:flex;gap:10px;flex-wrap:wrap;position:sticky;top:56px;z-index:90;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(20px);padding:16px 0;margin-bottom:28px;border-bottom:1px solid var(--line-2)}
+  .proj-filters{display:flex;flex-direction:column;gap:10px;position:sticky;top:56px;z-index:90;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(20px);padding:16px 0;margin-bottom:28px;border-bottom:1px solid var(--line-2)}
   .filter-fade{display:none;position:sticky;right:0;align-self:stretch;flex:0 0 24px;margin-left:-24px;pointer-events:none;background:linear-gradient(to right,rgba(255,255,255,0),rgba(255,255,255,.95) 60%)}
   .filter-btn{font-family:var(--sans);font-size:14px;font-weight:600;padding:9px 18px;border-radius:100px;border:1px solid var(--line);background:var(--white);color:var(--grey);cursor:pointer;transition:transform .2s var(--ease),background .2s,color .2s,border-color .2s}
   .filter-btn:hover{border-color:var(--ink);color:var(--ink)}
@@ -90,11 +90,11 @@
   .proj-entry:last-child{border-bottom:none;padding-bottom:0}
   .proj-media{position:relative;display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--off)}
   .proj-media img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
-  .proj-badge{position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:10px;letter-spacing:.05em;text-transform:uppercase;background:rgba(255,255,255,.28);backdrop-filter:blur(14px) saturate(180%);-webkit-backdrop-filter:blur(14px) saturate(180%);border:1px solid rgba(255,255,255,.5);color:#fff;padding:5px 11px;border-radius:100px}
-  .proj-index{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--grey-mute);display:block;margin-bottom:10px}
-  .proj-body h2{font-family:var(--sans);font-size:1.7rem;font-weight:700;letter-spacing:-.02em;color:var(--black);margin-bottom:18px}
+  .proj-badge{position:absolute;top:14px;right:14px;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;background:rgba(17,17,17,.82);border:1px solid rgba(255,255,255,.2);color:#fff;padding:5px 11px;border-radius:100px}
+  .proj-index{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;color:var(--grey-mute);display:block;margin-bottom:10px}
+  .proj-body h3{font-family:var(--sans);font-size:1.7rem;font-weight:700;letter-spacing:-.02em;color:var(--black);margin-bottom:18px}
   .proj-block{margin-bottom:18px}
-  .proj-block h4{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-mute);margin-bottom:6px}
+  .proj-block h4{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-mute);margin-bottom:6px}
   .proj-block p{font-size:15px;color:var(--grey);line-height:1.6}
   .proj-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
   .proj-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:inherit;font-size:14px;font-weight:600;padding:11px 20px;border-radius:100px;transition:transform .2s var(--ease),background .2s,color .2s;border:1px solid var(--ink);cursor:pointer}
@@ -108,7 +108,7 @@
   .proj-grid .proj-entry:first-child,.proj-grid .proj-entry:nth-child(2){padding-top:0}
   .proj-grid .proj-entry:last-child{border-bottom:none;padding-bottom:0}
   .proj-grid .proj-media{margin-bottom:20px}
-  .proj-grid .proj-body h2{font-size:1.35rem;margin-bottom:10px}
+  .proj-grid .proj-body h3{font-size:1.35rem;margin-bottom:10px}
   .proj-grid .proj-block p{font-size:14.5px}
   .proj-grid .proj-links{margin-top:16px;padding-top:16px}
 
@@ -154,9 +154,9 @@
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
   .proj-media[data-gallery]{cursor:zoom-in}
-  .lightbox{position:fixed;inset:0;z-index:400;background:rgba(10,10,10,.92);display:flex;align-items:center;justify-content:center;padding:56px 24px}
+  .lightbox{position:fixed;inset:0;z-index:400;background:rgba(10,10,10,.92);display:flex;align-items:flex-start;justify-content:center;padding:40px 24px 150px}
   .lightbox[hidden]{display:none}
-  .lightbox-img{max-width:min(100%,1100px);max-height:82vh;object-fit:contain;border-radius:8px;box-shadow:0 24px 64px rgba(0,0,0,.5)}
+  .lightbox-img{max-width:min(100%,1100px);max-height:calc(100vh - 210px);object-fit:contain;border-radius:8px;box-shadow:0 24px 64px rgba(0,0,0,.5)}
   .lightbox-close,.lightbox-prev,.lightbox-next{position:fixed;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:100px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font-size:20px;cursor:pointer;transition:background .2s,transform .2s}
   .lightbox-close:hover,.lightbox-prev:hover,.lightbox-next:hover{background:rgba(255,255,255,.22)}
   .lightbox-close{top:20px;right:20px}
@@ -167,8 +167,10 @@
   .lightbox-thumbs{display:flex;gap:8px;overflow-x:auto;max-width:92vw;padding:4px;scrollbar-width:none}
   .lightbox-thumbs[hidden]{display:none}
   .lightbox-thumbs::-webkit-scrollbar{display:none}
+  .lightbox-thumb{padding:0;border:0;background:none;cursor:pointer;flex-shrink:0;border-radius:6px}
   .lightbox-thumbs img{width:52px;height:52px;object-fit:cover;border-radius:6px;cursor:pointer;opacity:.5;border:2px solid transparent;flex-shrink:0;transition:opacity .2s,border-color .2s}
   .lightbox-thumbs img:hover{opacity:.85}
+  .lightbox-thumb.active img{opacity:1;border-color:#fff}
   .lightbox-thumbs img.active{opacity:1;border-color:#fff}
   .lightbox-count{font-family:var(--mono);font-size:12.5px;letter-spacing:.05em;color:rgba(255,255,255,.85);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 14px;border-radius:100px}
   @media(max-width:640px){
@@ -178,20 +180,49 @@
     .lightbox-close{top:12px;right:12px}
     .lightbox-thumbs img{width:40px;height:40px}
   }
+
+  /* page header, groups, filters, CTA */
+  .proj-hero{padding:96px 0 32px}
+  .proj-hero-title{font-family:var(--hand);font-size:clamp(3rem,7vw,5.4rem);font-weight:700;line-height:1;color:var(--black);margin-bottom:16px}
+  .proj-hero .sec-intro{max-width:620px}
+  .filter-row{display:flex;gap:10px;flex-wrap:wrap}
+  .filter-row[hidden]{display:none}
+  .filter-btn.sub{font-size:13px;padding:7px 14px}
+  .filter-count{display:inline-block;margin-left:7px;font-size:12px;opacity:.7;font-weight:600}
+  .proj-group{margin-bottom:96px}
+  .proj-group:last-of-type{margin-bottom:0}
+  .proj-group[hidden],.proj-entry[hidden]{display:none!important}
+  .group-head{margin-bottom:44px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .group-title{font-family:var(--hand);font-size:clamp(2.2rem,4vw,3.2rem);font-weight:700;line-height:1;color:var(--black);margin-bottom:8px}
+  .group-intro{font-size:16px;color:var(--grey);max-width:620px}
+  .proj-role{font-size:14px;font-weight:600;color:var(--accent-ink);margin:-10px 0 18px}
+  .proj-empty{text-align:center;color:var(--grey);padding:60px 0}
+  a.proj-btn[target="_blank"]::after{content:"\2197";font-size:.9em;margin-left:2px}
+  .proj-media img{transition:transform .45s var(--ease)}
+  a.proj-media:hover img{transform:scale(1.03)}
+  .proj-cta{background:var(--accent-wash);text-align:center;padding:96px 0}
+  .proj-cta h2{font-family:var(--hand);font-size:clamp(2.6rem,5vw,4rem);font-weight:700;line-height:1;color:var(--black);margin-bottom:16px}
+  .proj-cta h2 em{font-style:normal;color:var(--accent-ink)}
+  .proj-cta p{font-size:1.1rem;color:var(--grey);max-width:480px;margin:0 auto 28px}
+  .proj-cta .btn-primary{background:var(--accent-ink)}
+  .lightbox-fig{display:flex;flex-direction:column;align-items:center;gap:12px;margin:0}
+  .lightbox-caption{color:rgba(255,255,255,.9);font-size:14px;font-weight:600}
+  .lightbox-count[hidden]{display:none}
+  @media(max-width:900px){
+    .proj-filters{overflow:visible;scroll-snap-type:none}
+    .filter-row{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+    .filter-row::-webkit-scrollbar{display:none}
+    .proj-hero{padding:64px 0 24px}
+  }
 </style>
 </head>
 <body>
-<noscript><style>#loader{display:none}</style></noscript>
-<div id="loader" aria-hidden="true">
-  <img src="assets/logo.svg" alt="" class="loader-mark">
-  <div class="loader-bar"><i></i></div>
-</div>
 <div id="progress"></div>
 
 <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
   <button type="button" class="lightbox-close" aria-label="Close preview">✕</button>
   <button type="button" class="lightbox-prev" aria-label="Previous image">‹</button>
-  <img class="lightbox-img" alt="">
+  <figure class="lightbox-fig"><img class="lightbox-img" alt=""><figcaption class="lightbox-caption"></figcaption></figure>
   <button type="button" class="lightbox-next" aria-label="Next image">›</button>
   <div class="lightbox-footer">
     <div class="lightbox-thumbs" hidden></div>
@@ -204,8 +235,13 @@
     <a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
       <a href="index.html#top">Home</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="highlights.html">Highlights</a>
+      <div class="nav-dropdown">
+        <a href="projects.html" class="nav-dropdown-toggle active" aria-current="page">Projects <svg class="nav-caret" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="projects.html#uiux">UI/UX Design</a>
+          <a href="projects.html#graphic">Graphic Design</a>
+        </div>
+      </div>
       <a href="resume.html">Resume</a>
       <a href="index.html#contact" class="nav-cta">Create</a>
     </div>
@@ -213,269 +249,338 @@
   </div>
 </nav>
 
+<header class="proj-hero">
+  <div class="wrap">
+    <span class="sec-num reveal">Projects</span>
+    <h1 class="proj-hero-title reveal">Selected work.</h1>
+    <p class="sec-intro reveal">Websites, apps, and dashboards on one side; brands, campaigns, and print on the other. Each one started with a real person who needed something to be clearer.</p>
+  </div>
+</header>
+
 <section id="proj-section">
   <div class="wrap">
-    <div class="proj-filters reveal" role="tablist" aria-label="Filter projects by category">
-      <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-      <button type="button" class="filter-btn" data-filter="landing-page" role="tab" aria-selected="false">Landing page</button>
-      <button type="button" class="filter-btn" data-filter="dashboard" role="tab" aria-selected="false">Dashboard</button>
-      <button type="button" class="filter-btn" data-filter="website" role="tab" aria-selected="false">Website</button>
-      <button type="button" class="filter-btn" data-filter="app" role="tab" aria-selected="false">App</button>
-      <button type="button" class="filter-btn" data-filter="branding" role="tab" aria-selected="false">Branding</button>
-      <button type="button" class="filter-btn" data-filter="logo" role="tab" aria-selected="false">Logo</button>
-      <button type="button" class="filter-btn" data-filter="ecommerce-promotion" role="tab" aria-selected="false">Ecommerce Promotion</button>
-      <button type="button" class="filter-btn" data-filter="social-media-content" role="tab" aria-selected="false">Social Media Content</button>
-      <button type="button" class="filter-btn" data-filter="event-graphics" role="tab" aria-selected="false">Event Graphics</button>
-      <button type="button" class="filter-btn" data-filter="invitations" role="tab" aria-selected="false">Invitations</button>
-      <div class="filter-fade" aria-hidden="true"></div>
+    <div class="proj-filters reveal" aria-label="Filter projects">
+      <div class="filter-row filter-main">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+        <button type="button" class="filter-btn" data-filter="graphic" aria-pressed="false">Graphic Design</button>
+      </div>
+      <div class="filter-row filter-sub" data-parent="uiux" hidden>
+        <button type="button" class="filter-btn sub" data-filter="website" aria-pressed="false">Websites</button>
+        <button type="button" class="filter-btn sub" data-filter="landing-page" aria-pressed="false">Landing Pages</button>
+        <button type="button" class="filter-btn sub" data-filter="app" aria-pressed="false">Apps</button>
+        <button type="button" class="filter-btn sub" data-filter="dashboard" aria-pressed="false">Dashboards</button>
+        <div class="filter-fade" aria-hidden="true"></div>
+      </div>
+      <div class="filter-row filter-sub" data-parent="graphic" hidden>
+        <button type="button" class="filter-btn sub" data-filter="branding" aria-pressed="false">Branding</button>
+        <button type="button" class="filter-btn sub" data-filter="logo" aria-pressed="false">Logos</button>
+        <button type="button" class="filter-btn sub" data-filter="editorial" aria-pressed="false">Editorial</button>
+        <button type="button" class="filter-btn sub" data-filter="ecommerce-promotion" aria-pressed="false">E-commerce Ads</button>
+        <button type="button" class="filter-btn sub" data-filter="social-media-content" aria-pressed="false">Social Media</button>
+        <button type="button" class="filter-btn sub" data-filter="event-graphics" aria-pressed="false">Events</button>
+        <button type="button" class="filter-btn sub" data-filter="invitations" aria-pressed="false">Invitations</button>
+        <div class="filter-fade" aria-hidden="true"></div>
+      </div>
     </div>
-    <div class="proj-list">
 
-      <div class="proj-entry reveal" data-category="app">
-        <a href="case-ourspace.html" class="proj-media"><span class="proj-badge">Case study</span><img src="assets/selected-projects/ourspace.png" alt="OurSpace screenshot"></a>
+    <div class="proj-group" id="uiux" data-group="uiux">
+      <div class="group-head reveal">
+        <h2 class="group-title">UI/UX Design</h2>
+        <p class="group-intro">Live websites, landing pages, an app, and an internal dashboard, from research and user flows to the final UI.</p>
+      </div>
+      <div class="proj-list">
+
+      <div class="proj-entry reveal" data-group="uiux" data-category="app">
+        <a href="case-ourspace.html" class="proj-media"><span class="proj-badge">Case study</span><img src="assets/selected-projects/ourspace.webp" alt="OurSpace writing studio interface" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">01 / 08 · Product</span>
-          <h2><a href="case-ourspace.html">OurSpace</a></h2>
-          <div class="proj-block"><h4>Problem</h4><p>Filipino fiction writers were juggling five separate apps including Docs for drafts, spreadsheets for outlines, Messenger for character bibles, and Twitter for beta readers, with nothing built for how they actually write.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Designed and built an all-in-one writing studio combining drafting, chapter management, outline tools, and community feedback into one distraction-free flow.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>A private haven that replaced five scattered tools with one, onboarding 1,000+ writers in its first week.</p></div>
+          <span class="proj-index">01 / 08 · Web app</span>
+          <h3><a href="case-ourspace.html">OurSpace</a></h3>
+          <p class="proj-role">Founder &amp; product designer · Research, UX, UI</p>
+          <div class="proj-block"><h4>Problem</h4><p>Filipino fiction writers were spread across five apps: Docs for drafts, spreadsheets for outlines, Messenger for character notes, and Twitter for beta readers. None of them fit how they actually write.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Interviewed and tested prototypes with 10 active writers, then designed one calm studio that brings drafting, chapters, outlines, and encouragement from other writers into a single flow.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>860 writers signed up in the first week of the soft launch, growing to 1,000+.</p></div>
           <div class="proj-links">
-            <a href="https://ourwriting.space/" target="_blank" rel="noopener" class="proj-btn primary">Web App</a>
+            <a href="case-ourspace.html" class="proj-btn primary">Read case study</a>
+            <a href="https://ourwriting.space/" target="_blank" rel="noopener" class="proj-btn ghost">Web app</a>
             <a href="https://ourspace.espasyo.org/" target="_blank" rel="noopener" class="proj-btn ghost">Website</a>
-            <a href="case-ourspace.html" class="proj-btn ghost">Case study</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="website">
-        <div class="proj-media"><img src="assets/selected-projects/sikat-aurora.png" alt="Síkat-Aurora Inc. screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="website">
+        <div class="proj-media"><img src="assets/selected-projects/sikat-aurora.webp" alt="Síkat-Aurora Inc. website" loading="lazy" decoding="async"></div>
         <div class="proj-body">
-          <span class="proj-index">02 / 08 · Nonprofit</span>
-          <h2>Síkat-Aurora Inc.</h2>
-          <div class="proj-block"><h4>Problem</h4><p>A youth-led literacy nonprofit in Baler, Aurora had an inspiring mission, but its online presence made it difficult for willing supporters to figure out how to actually take action.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Structured the entire experience around three friction-free pathways to volunteer, donate, or sponsor, giving every visitor an obvious next step the moment they arrive.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>A community-driven platform built for measurable action and community backing, not just passive awareness.</p></div>
+          <span class="proj-index">02 / 08 · Nonprofit website</span>
+          <h3>Síkat-Aurora Inc.</h3>
+          <!-- TODO (Gera): add your role and one result, e.g. volunteer sign-ups after launch -->
+          <div class="proj-block"><h4>Problem</h4><p>A youth-led literacy nonprofit in Baler, Aurora had a strong mission, but people who wanted to help couldn't tell how to get involved.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Organized the whole site around three clear paths (volunteer, donate, or sponsor) so every visitor sees their next step right away.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A site that turns interest into action instead of just raising awareness.</p></div>
           <div class="proj-links">
             <a href="https://sikataurora.org/" target="_blank" rel="noopener" class="proj-btn primary">Live website</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="landing-page">
-        <div class="proj-media"><img src="assets/selected-projects/learnwithaaya.png" alt="Learn with Teacher Aiah screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="landing-page">
+        <div class="proj-media"><img src="assets/selected-projects/learnwithaaya.webp" alt="Learn with Teacher Aiah landing page" loading="lazy" decoding="async"></div>
         <div class="proj-body">
           <span class="proj-index">03 / 08 · Landing page</span>
-          <h2>Learn with Teacher Aiah</h2>
-          <div class="proj-block"><h4>Problem</h4><p>Interested students were bouncing before booking a session because the inquiry process was fragmented and key details like pricing and trial lessons were hard to find.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Re-architected the landing page around a single, focused booking flow, placing trial options and transparent pricing front and center.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>A high-converting tutor landing page that turns casual interest into confirmed student bookings.</p></div>
+          <h3>Learn with Teacher Aiah</h3>
+          <!-- TODO (Gera): add your role and one result, e.g. bookings per month before/after -->
+          <div class="proj-block"><h4>Problem</h4><p>Students were leaving before they booked a session because inquiries were scattered and key details like pricing and trial lessons were hard to find.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Redesigned the page around one booking flow, with trial options and clear pricing up front.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A tutor landing page that takes a curious visitor to a booked lesson in a few steps.</p></div>
           <div class="proj-links">
             <a href="https://learnwithaya.space/" target="_blank" rel="noopener" class="proj-btn primary">Live website</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="website">
-        <div class="proj-media"><img src="assets/selected-projects/abenson-apple-store.png" alt="Abenson Apple Store screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="website">
+        <div class="proj-media"><img src="assets/selected-projects/abenson-apple-store.webp" alt="Abenson Apple Store page" loading="lazy" decoding="async"></div>
         <div class="proj-body">
           <span class="proj-index">04 / 08 · E-commerce</span>
-          <h2>Abenson · Apple Store</h2>
-          <div class="proj-block"><h4>Problem</h4><p>With hundreds of premium devices and accessories, a major retailer's brand storefront risked overwhelming shoppers with catalog clutter.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Re-engineered the product hierarchy with curated category pathways, clear visual cues, and focused comparison points.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>A clean, brand-compliant digital storefront that guides shoppers to the right device faster.</p></div>
+          <h3>Abenson · Apple Store</h3>
+          <p class="proj-role">UI/UX Designer · Abenson Ventures Inc.</p>
+          <!-- TODO (Gera): say what was yours vs the team's, and add a result if you have one -->
+          <div class="proj-block"><h4>Problem</h4><p>With hundreds of Apple devices and accessories, the brand store risked overwhelming shoppers with a cluttered catalog.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Redesigned the product hierarchy with curated category paths, clear visual cues, and focused comparison points.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A clean storefront that follows Apple's brand rules and gets shoppers to the right device faster.</p></div>
           <div class="proj-links">
             <a href="https://www.abenson.com/brands/apple-store" target="_blank" rel="noopener" class="proj-btn primary">Live website</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="landing-page">
-        <div class="proj-media"><img src="assets/selected-projects/abenson-sleeppage.png" alt="Abenson Sleep Page screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="landing-page">
+        <div class="proj-media"><img src="assets/selected-projects/abenson-sleeppage.webp" alt="Abenson Sleep Page" loading="lazy" decoding="async"></div>
         <div class="proj-body">
           <span class="proj-index">05 / 08 · E-commerce</span>
-          <h2>Abenson · Sleep Page</h2>
-          <div class="proj-block"><h4>Problem</h4><p>Buying a mattress is a high-consideration purchase. Shoppers were getting lost in generic product grids without a way to evaluate options based on how they actually sleep.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Designed an intuitive shopping journey organized around sleeping comfort, bed size, and household budget.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>A guided category experience that helps shoppers make confident decisions instead of bouncing.</p></div>
+          <h3>Abenson · Sleep Page</h3>
+          <p class="proj-role">UI/UX Designer · Abenson Ventures Inc.</p>
+          <div class="proj-block"><h4>Problem</h4><p>A mattress is a big purchase, and generic product grids gave shoppers no way to compare options by how they actually sleep.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Designed a shopping journey organized around sleeping comfort, bed size, and budget.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A guided category page that helps shoppers choose with confidence.</p></div>
           <div class="proj-links">
             <a href="https://www.abenson.com/sleep-page" target="_blank" rel="noopener" class="proj-btn primary">Live website</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="website">
-        <div class="proj-media"><img src="assets/selected-projects/why-abz.png" alt="ABZ · Why ABZ screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="website">
+        <div class="proj-media"><img src="assets/selected-projects/why-abz.webp" alt="ABZ Why ABZ page" loading="lazy" decoding="async"></div>
         <div class="proj-body">
           <span class="proj-index">06 / 08 · E-commerce</span>
-          <h2>ABZ · Why ABZ</h2>
-          <div class="proj-block"><h4>Problem</h4><p>Abenson needed a dedicated digital storefront that resonated with younger, mobile-first shoppers without fragmenting the parent company's brand trust.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Crafted a vibrant, lifestyle-led narrative focused on immediate savings, exclusive perks, and dependable delivery.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>A fresh, youth-oriented lifestyle tech storefront that drove engagement while preserving corporate brand equity.</p></div>
+          <h3>ABZ · Why ABZ</h3>
+          <p class="proj-role">UI/UX Designer · Abenson Ventures Inc.</p>
+          <div class="proj-block"><h4>Problem</h4><p>Abenson needed a storefront that spoke to younger, mobile-first shoppers without losing the trust of the parent brand.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Designed a bright, lifestyle-led page built around savings, exclusive perks, and reliable delivery.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A youthful tech storefront that still feels like part of the Abenson family.</p></div>
           <div class="proj-links">
             <a href="https://abz.com.ph/why-abz" target="_blank" rel="noopener" class="proj-btn primary">Live website</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="landing-page">
-        <div class="proj-media"><img src="assets/selected-projects/project-cares.png" alt="Abenson Project Cares screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="landing-page">
+        <div class="proj-media"><img src="assets/selected-projects/project-cares.webp" alt="Abenson Project Cares page" loading="lazy" decoding="async"></div>
         <div class="proj-body">
-          <span class="proj-index">07 / 08 · Community</span>
-          <h2>Abenson · Project Cares</h2>
-          <div class="proj-block"><h4>Problem</h4><p>Corporate social responsibility pages often read like dry annual reports, burying genuine grassroots impact behind formal text and institutional jargon.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Designed an inviting, human-centered foundation hub with polaroid photography, clear impact pillars, and accessible pathways to explore community initiatives across education, healthcare, and the environment.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>An inspiring digital destination for Abenson and W&J Lim Foundation that celebrates real community stories and deepens trust with customers and partners.</p></div>
+          <span class="proj-index">07 / 08 · Foundation page</span>
+          <h3>Abenson · Project Cares</h3>
+          <p class="proj-role">UI/UX Designer · Abenson Ventures Inc.</p>
+          <div class="proj-block"><h4>Problem</h4><p>Corporate social responsibility pages often read like annual reports, hiding real community stories behind formal text.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Designed a warm foundation hub with polaroid-style photos, clear impact pillars, and easy paths into education, healthcare, and environment programs.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A home for Abenson and the W&amp;J Lim Foundation's community stories that customers and partners can actually enjoy reading.</p></div>
           <div class="proj-links">
             <a href="https://www.abenson.com/project-cares" target="_blank" rel="noopener" class="proj-btn primary">Live website</a>
           </div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="dashboard">
-        <div class="proj-media"><span class="proj-badge">Prototype</span><img src="assets/selected-projects/google-review-automation.png" alt="Google Review Automation screenshot"></div>
+      <div class="proj-entry reveal" data-group="uiux" data-category="dashboard">
+        <div class="proj-media"><span class="proj-badge">Prototype</span><img src="assets/selected-projects/google-review-automation.webp" alt="Google Review Automation dashboard" loading="lazy" decoding="async"></div>
         <div class="proj-body">
-          <span class="proj-index">08 / 08 · Internal tool</span>
-          <h2>Google Review Automation</h2>
-          <div class="proj-block"><h4>Problem</h4><p>Store managers across multiple branch locations were losing hours manually tracking and responding to customer Google reviews, leading to slow replies and missed feedback.</p></div>
-          <div class="proj-block"><h4>Approach</h4><p>Designed an internal operations dashboard prototype that centralized multi-store review streams, streamlined response templates, and automated sentiment tracking.</p></div>
-          <div class="proj-block"><h4>Outcome</h4><p>An intuitive internal tool prototype designed to cut response overhead and maintain consistent store reputation.</p></div>
+          <span class="proj-index">08 / 08 · Internal dashboard</span>
+          <h3>Google Review Automation</h3>
+          <p class="proj-role">UI/UX Designer · Abenson Ventures Inc.</p>
+          <div class="proj-block"><h4>Problem</h4><p>Store managers across many branches spent hours tracking and answering Google reviews by hand, so replies were slow and feedback got missed.</p></div>
+          <div class="proj-block"><h4>Approach</h4><p>Designed a dashboard prototype that puts every store's reviews in one place, with reply templates and sentiment tracking.</p></div>
+          <div class="proj-block"><h4>Outcome</h4><p>A clickable prototype that shows how managers could reply faster and keep every branch's reputation consistent.</p></div>
           <div class="proj-links">
             <a href="https://www.figma.com/proto/giiJkOmtjZv0q6H3NR2nnm/Google-Review-Automation?node-id=691-22817&p=f" target="_blank" rel="noopener" class="proj-btn primary">View prototype</a>
           </div>
         </div>
       </div>
 
+      </div>
+    </div>
+
+    <div class="proj-group" id="graphic" data-group="graphic">
+      <div class="group-head reveal">
+        <h2 class="group-title">Graphic Design</h2>
+        <p class="group-intro">Brand identities, logos, campaign ads, event collateral, editorial layouts, and invitations, made for print and for the feed.</p>
+      </div>
       <div class="proj-grid">
 
-      <div class="proj-entry reveal" data-category="branding">
-        <a href="assets/graphic-designs/Roebs%20Cup/Roeb_s%20Cup%20Project.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Roebs%20Cup/Roeb_s%20Cup%20Project.png","assets/graphic-designs/Roebs%20Cup/Roeb_s%20Cup%20Project2.png"]'><img src="assets/graphic-designs/covers/roebs-cup.jpg" alt="Roeb's Cup menu design" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="social-media-content">
+        <a href="assets/graphic-designs/ICARE%20Families/post-01.webp" class="proj-media" data-gallery='["assets/graphic-designs/ICARE%20Families/post-01.webp","assets/graphic-designs/ICARE%20Families/post-02.webp","assets/graphic-designs/ICARE%20Families/post-03.webp","assets/graphic-designs/ICARE%20Families/post-04.webp","assets/graphic-designs/ICARE%20Families/post-05.webp","assets/graphic-designs/ICARE%20Families/post-06.webp","assets/graphic-designs/ICARE%20Families/post-07.webp","assets/graphic-designs/ICARE%20Families/post-08.webp","assets/graphic-designs/ICARE%20Families/post-09.webp","assets/graphic-designs/ICARE%20Families/post-10.webp","assets/graphic-designs/ICARE%20Families/post-11.webp","assets/graphic-designs/ICARE%20Families/post-12.webp"]'><span class="proj-badge">Client · 2026</span><img src="assets/graphic-designs/covers/icare.jpg" alt="ICARE Families Instagram carousel cover" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">01 / 11 · Branding</span>
-          <h2>Roeb's Cup</h2>
-          <div class="proj-block"><p>Full brand identity and print packaging system for a neighborhood cafe in Aurora, including branded cups and a structured, legible menu layout for coffee, fruit soda, matcha, and snacks.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">01 / 13 · Social media</span>
+          <h3>ICARE Families</h3>
+          <div class="proj-block"><p>Weekly Instagram carousels, single posts, and reel covers for an Australian family support service, on mental health, supervised visitation, and parenting programs. One headline and color system keeps every post recognizable, while the tone stays warm and calm for sensitive topics.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="logo">
-        <a href="assets/graphic-designs/Logos/SIKAT%20-%20AURORA%20LOGO%20(WITHOUT%20BACKGROUND).png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Logos/SIKAT%20-%20AURORA%20LOGO%20(WITHOUT%20BACKGROUND).png","assets/graphic-designs/Logos/1659344427161.png"]'><img src="assets/graphic-designs/covers/logos.jpg" alt="Síkat-Aurora Inc. logo mark" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="branding">
+        <a href="assets/graphic-designs/Roebs%20Cup/Roeb_s%20Cup%20Project.webp" class="proj-media" data-gallery='["assets/graphic-designs/Roebs%20Cup/Roeb_s%20Cup%20Project.webp","assets/graphic-designs/Roebs%20Cup/Roeb_s%20Cup%20Project2.webp"]'><img src="assets/graphic-designs/covers/roebs-cup.jpg" alt="Roeb's Cup cafe branding" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">02 / 11 · Logo</span>
-          <h2>Síkat-Aurora Inc.</h2>
-          <div class="proj-block"><p>Core identity marks for a grassroots youth movement, crafting the primary sun-and-moon emblem alongside the official Baler chapter badge.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">02 / 13 · Branding</span>
+          <h3>Roeb's Cup</h3>
+          <div class="proj-block"><p>Brand identity and print packaging for a neighborhood cafe in Aurora, including branded cups and an easy-to-read menu for coffee, fruit soda, matcha, and snacks.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="logo">
-        <a href="assets/graphic-designs/Logos/TVOTS.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Logos/TVOTS.png"]'><img src="assets/graphic-designs/Logos/TVOTS.png" alt="The Voice of the Sierra logo mark" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="logo">
+        <a href="assets/graphic-designs/Logos/SIKAT%20-%20AURORA%20LOGO%20(WITHOUT%20BACKGROUND).webp" class="proj-media" data-gallery='["assets/graphic-designs/Logos/SIKAT%20-%20AURORA%20LOGO%20(WITHOUT%20BACKGROUND).webp","assets/graphic-designs/Logos/1659344427161.webp"]'><img src="assets/graphic-designs/covers/logos.jpg" alt="Síkat-Aurora Inc. logo" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">03 / 11 · Logo</span>
-          <h2>The Voice of the Sierra</h2>
-          <div class="proj-block"><p>Official masthead insignia for a regional publication, unifying a horn, fountain pen, camera aperture, and peace dove into a balanced symbol of local journalism.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">03 / 13 · Logo</span>
+          <h3>Síkat-Aurora Inc.</h3>
+          <div class="proj-block"><p>Identity marks for a grassroots youth movement: the main sun-and-moon emblem and the official Baler chapter badge.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="ecommerce-promotion">
-        <a href="assets/graphic-designs/Love%20Shopping/BUDOL%20DEALS%20FORMAT%20(2).png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Love%20Shopping/BUDOL%20DEALS%20FORMAT%20(2).png","assets/graphic-designs/Love%20Shopping/Sale.png"]'><img src="assets/graphic-designs/covers/loveshopping.jpg" alt="LoveShopping.ph promo ad" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="logo">
+        <a href="assets/graphic-designs/Logos/TVOTS.webp" class="proj-media" data-gallery='["assets/graphic-designs/Logos/TVOTS.webp"]'><img src="assets/graphic-designs/Logos/TVOTS.webp" alt="The Voice of the Sierra logo" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">04 / 11 · Ecommerce Promotion</span>
-          <h2>LoveShopping.ph</h2>
-          <div class="proj-block"><p>High-converting campaign creatives and voucher graphics for Shopee and Lazada storefronts, built for fast mobile skimming and clear discount mechanics.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">04 / 13 · Logo</span>
+          <h3>The Voice of the Sierra</h3>
+          <div class="proj-block"><p>Masthead emblem for a campus publication, combining a horn, fountain pen, camera aperture, and peace dove into one balanced symbol of student journalism.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="social-media-content">
-        <a href="assets/graphic-designs/Parlax%20Systems/embrace%20growth%20mindset.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Parlax%20Systems/embrace%20growth%20mindset.png","assets/graphic-designs/Parlax%20Systems/Jan%2015_Carousel_Edumarketing.png","assets/graphic-designs/Parlax%20Systems/Jan%2017_Static_Edumarketing.png","assets/graphic-designs/Parlax%20Systems/Jan%2019_Static_Edumarketing.png","assets/graphic-designs/Parlax%20Systems/Jan%2022_Static%20(2).png","assets/graphic-designs/Parlax%20Systems/Jan%2024_Static%20(3).png","assets/graphic-designs/Parlax%20Systems/Jan%2029_Carousel.png"]'><img src="assets/graphic-designs/covers/parlax.jpg" alt="Parlax Systems social media post" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="editorial">
+        <a href="assets/graphic-designs/Voice%20of%20the%20Sierra/page-1.webp" class="proj-media" data-gallery='["assets/graphic-designs/Voice%20of%20the%20Sierra/page-1.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-2.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-3.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-4.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-5.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-6.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-7.webp","assets/graphic-designs/Voice%20of%20the%20Sierra/page-8.webp"]'><img src="assets/graphic-designs/covers/voiceofthesierra.jpg" alt="The Voice of the Sierra layout portfolio" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">05 / 11 · Social Media Content</span>
-          <h2>Parlax Systems</h2>
-          <div class="proj-block"><p>Educational carousel systems and editorial static posts for a corporate consultancy, pairing actionable advisory frameworks with clean typographic structure.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">05 / 13 · Editorial</span>
+          <h3>The Voice of the Sierra · Layouts</h3>
+          <div class="proj-block"><p>Three years as Head Layout Artist for the official student publication of Aurora State College of Technology: newspaper layouts, covers, and every social media graphic.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button><a href="assets/graphic-designs/THE%20VOICE%20OF%20THE%20SIERRA.pdf" target="_blank" rel="noopener" class="proj-btn ghost">Full PDF (23 MB)</a></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="social-media-content">
-        <a href="assets/graphic-designs/Bubble%20Tea%20House%20Project/Pubmat%201.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Bubble%20Tea%20House%20Project/Pubmat%201.png","assets/graphic-designs/Bubble%20Tea%20House%20Project/2v3.png"]'><img src="assets/graphic-designs/covers/bubbletea.jpg" alt="1697 Bubble Tea House promo graphic" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="ecommerce-promotion">
+        <a href="assets/graphic-designs/Love%20Shopping/BUDOL%20DEALS%20FORMAT%20(2).webp" class="proj-media" data-gallery='["assets/graphic-designs/Love%20Shopping/BUDOL%20DEALS%20FORMAT%20(2).webp","assets/graphic-designs/Love%20Shopping/Sale.webp"]'><img src="assets/graphic-designs/covers/loveshopping.jpg" alt="LoveShopping.ph promo ad" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">06 / 11 · Social Media Content</span>
-          <h2>1697 Bubble Tea House</h2>
-          <div class="proj-block"><p>Launch announcement graphics introducing a specialty beverage lineup, using playful typography and appetizing contrast to drive weekend foot traffic.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">06 / 13 · E-commerce ads</span>
+          <h3>LoveShopping.ph</h3>
+          <div class="proj-block"><p>Campaign creatives and voucher graphics for Shopee and Lazada stores, designed so shoppers get the deal at a glance on mobile.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="ecommerce-promotion">
-        <a href="assets/graphic-designs/urbantech/April%2029_Static%20(4).png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/urbantech/April%2029_Static%20(4).png","assets/graphic-designs/urbantech/1.png","assets/graphic-designs/urbantech/Sale%20(2).png","assets/graphic-designs/urbantech/Sample%201.png"]'><img src="assets/graphic-designs/covers/urbantech.jpg" alt="Urbantech product ad" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="ecommerce-promotion">
+        <a href="assets/graphic-designs/Twin%20Success/Sale.webp" class="proj-media" data-gallery='["assets/graphic-designs/Twin%20Success/Sale.webp","assets/graphic-designs/Twin%20Success/Sale%20(2).webp","assets/graphic-designs/Twin%20Success/Store%20Voucher%20(3).webp"]'><img src="assets/graphic-designs/covers/twinsuccess.jpg" alt="Twin Success sale campaign graphic" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">07 / 11 · Ecommerce Promotion</span>
-          <h2>Urbantech</h2>
-          <div class="proj-block"><p>Conversion-focused marketplace ads and customer social proof creatives designed to elevate gadget listings across Shopee and Lazada.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">07 / 13 · E-commerce ads</span>
+          <h3>Twin Success Merchandizing</h3>
+          <div class="proj-block"><p>Sale campaigns and store vouchers made as Multimedia Designer, on fast turnarounds and consistent with the brand across every channel.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="event-graphics">
-        <a href="assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/BALER%20TRIP%20SCHEDULE%20-%20CUBAO.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/BALER%20TRIP%20SCHEDULE%20-%20CUBAO.png","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2273.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2411.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2416.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2438.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2521.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2522.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2523.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_3561.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_3562.PNG","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_7105.PNG"]'><img src="assets/graphic-designs/covers/baysinn.jpg" alt="Bay's Inn Surf & Music Festival trip schedule graphic" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="ecommerce-promotion">
+        <a href="assets/graphic-designs/urbantech/April%2029_Static%20(4).webp" class="proj-media" data-gallery='["assets/graphic-designs/urbantech/April%2029_Static%20(4).webp","assets/graphic-designs/urbantech/1.webp","assets/graphic-designs/urbantech/Sale%20(2).webp","assets/graphic-designs/urbantech/Sample%201.webp"]'><img src="assets/graphic-designs/covers/urbantech.jpg" alt="Urbantech product ad" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">08 / 11 · Event Graphics</span>
-          <h2>Bay's Inn Surf &amp; Music Festival</h2>
-          <div class="proj-block"><p>Full festival print and social collateral for a premier Baler coastal event, including Cubao-to-Baler bus trip schedules, artist lineups, and sponsor stage guides.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">08 / 13 · E-commerce ads</span>
+          <h3>Urbantech</h3>
+          <div class="proj-block"><p>Marketplace ads and customer-review graphics that make gadget listings stand out on Shopee and Lazada.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="branding">
-        <div class="proj-media placeholder-media"><span class="proj-badge">PDF</span><span class="placeholder-label">The Voice of the Sierra</span></div>
+      <div class="proj-entry reveal" data-group="graphic" data-category="social-media-content">
+        <a href="assets/graphic-designs/Parlax%20Systems/embrace%20growth%20mindset.webp" class="proj-media" data-gallery='["assets/graphic-designs/Parlax%20Systems/embrace%20growth%20mindset.webp","assets/graphic-designs/Parlax%20Systems/Jan%2015_Carousel_Edumarketing.webp","assets/graphic-designs/Parlax%20Systems/Jan%2017_Static_Edumarketing.webp","assets/graphic-designs/Parlax%20Systems/Jan%2019_Static_Edumarketing.webp","assets/graphic-designs/Parlax%20Systems/Jan%2022_Static%20(2).webp","assets/graphic-designs/Parlax%20Systems/Jan%2024_Static%20(3).webp","assets/graphic-designs/Parlax%20Systems/Jan%2029_Carousel.webp"]'><img src="assets/graphic-designs/covers/parlax.jpg" alt="Parlax Systems social media post" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">09 / 11 · Branding</span>
-          <h2>The Voice of the Sierra</h2>
-          <div class="proj-block"><p>Editorial grid layout, typographic pacing, and cover design for a regional print publication, balancing heavy reporting with clean reader navigation.</p></div>
-          <div class="proj-links"><a href="assets/graphic-designs/THE%20VOICE%20OF%20THE%20SIERRA.pdf" target="_blank" rel="noopener" class="proj-btn primary">View PDF</a></div>
+          <span class="proj-index">09 / 13 · Social media</span>
+          <h3>Parlax Systems</h3>
+          <div class="proj-block"><p>Educational carousels and static posts for a business consultancy, pairing practical advice with clean, readable type.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="invitations">
-        <a href="assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/FRONT.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/FRONT.png","assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/2nd%20page.png","assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/3rd%20page.png","assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/4th%20page.png"]'><img src="assets/graphic-designs/covers/wedding.jpg" alt="Jan Orville and Novelyn wedding invitation" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="social-media-content">
+        <a href="assets/graphic-designs/Bubble%20Tea%20House%20Project/Pubmat%201.webp" class="proj-media" data-gallery='["assets/graphic-designs/Bubble%20Tea%20House%20Project/Pubmat%201.webp","assets/graphic-designs/Bubble%20Tea%20House%20Project/2v3.webp"]'><img src="assets/graphic-designs/covers/bubbletea.jpg" alt="1697 Bubble Tea House promo graphic" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">10 / 11 · Invitations</span>
-          <h2>Jan Orville &amp; Novelyn</h2>
-          <div class="proj-block"><p>A bespoke floral wedding invitation suite, blending custom typography, gentle botanical palettes, and a cohesive multi-card ceremony program.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">10 / 13 · Social media</span>
+          <h3>1697 Bubble Tea House</h3>
+          <div class="proj-block"><p>Launch graphics for a new drinks lineup, with playful type and mouth-watering color to bring people in on the weekend.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
-      <div class="proj-entry reveal" data-category="invitations">
-        <a href="assets/graphic-designs/Lilibeth_Retirement%20Party/11%20FULL%20INVITATION.png" target="_blank" rel="noopener" class="proj-media" data-gallery='["assets/graphic-designs/Lilibeth_Retirement%20Party/11%20FULL%20INVITATION.png"]'><img src="assets/graphic-designs/covers/retirement.jpg" alt="Lilibeth's retirement party invitation" loading="lazy"></a>
+      <div class="proj-entry reveal" data-group="graphic" data-category="event-graphics">
+        <a href="assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/BALER%20TRIP%20SCHEDULE%20-%20CUBAO.webp" class="proj-media" data-gallery='["assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/BALER%20TRIP%20SCHEDULE%20-%20CUBAO.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2273.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2411.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2416.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2438.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2521.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2522.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_2523.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_3561.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_3562.webp","assets/graphic-designs/BAY_S%20INN%20SURF%20&amp;%20MUSIC%20FESTIVAL/IMG_7105.webp"]'><img src="assets/graphic-designs/covers/baysinn.jpg" alt="Bay's Inn Surf and Music Festival trip schedule" loading="lazy" decoding="async"></a>
         <div class="proj-body">
-          <span class="proj-index">11 / 11 · Invitations</span>
-          <h2>Lilibeth's Retirement Party</h2>
-          <div class="proj-block"><p>A warm milestone invitation suite designed to celebrate 38 years of dedicated public school teaching, community leadership, and mentorship.</p></div>
-          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View</button></div>
+          <span class="proj-index">11 / 13 · Events</span>
+          <h3>Bay's Inn Surf &amp; Music Festival</h3>
+          <div class="proj-block"><p>Print and social collateral for a coastal festival in Baler, including Cubao-to-Baler bus schedules, artist lineups, and sponsor stage guides.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
+        </div>
+      </div>
+
+      <div class="proj-entry reveal" data-group="graphic" data-category="invitations">
+        <a href="assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/FRONT.webp" class="proj-media" data-gallery='["assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/FRONT.webp","assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/2nd%20page.webp","assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/3rd%20page.webp","assets/graphic-designs/Jan%20Orville%20&amp;%20Novelyn%20-%20Wedding%20Invitation/4th%20page.webp"]'><img src="assets/graphic-designs/covers/wedding.jpg" alt="Jan Orville and Novelyn wedding invitation" loading="lazy" decoding="async"></a>
+        <div class="proj-body">
+          <span class="proj-index">12 / 13 · Invitations</span>
+          <h3>Jan Orville &amp; Novelyn</h3>
+          <div class="proj-block"><p>A floral wedding invitation suite with custom type, a soft botanical palette, and a matching multi-card ceremony program.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
+        </div>
+      </div>
+
+      <div class="proj-entry reveal" data-group="graphic" data-category="invitations">
+        <a href="assets/graphic-designs/Lilibeth_Retirement%20Party/11%20FULL%20INVITATION.webp" class="proj-media" data-gallery='["assets/graphic-designs/Lilibeth_Retirement%20Party/11%20FULL%20INVITATION.webp"]'><img src="assets/graphic-designs/covers/retirement.jpg" alt="Lilibeth's retirement party invitation" loading="lazy" decoding="async"></a>
+        <div class="proj-body">
+          <span class="proj-index">13 / 13 · Invitations</span>
+          <h3>Lilibeth's Retirement Party</h3>
+          <div class="proj-block"><p>A warm invitation celebrating 38 years of public school teaching, leadership, and mentorship.</p></div>
+          <div class="proj-links"><button type="button" class="proj-btn ghost gallery-open">View designs</button></div>
         </div>
       </div>
 
       </div>
-
     </div>
+    <p class="proj-empty" hidden>No projects in this category yet.</p>
+  </div>
+</section>
+
+<section class="proj-cta">
+  <div class="wrap reveal">
+    <h2>Like what you see? <em>Let's create yours.</em></h2>
+    <p>Tell me about your website, app, brand, or campaign. I'll reply within 24 to 48 hours.</p>
+    <a href="index.html#contact" class="btn btn-primary">Start a project</a>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand"><a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UX/UI Designer &amp; Product Builder. Designing intuitive web products, dashboards, and digital systems for founders and growing teams.</p></div>
+      <div class="foot-brand"><a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
       <div class="foot-links">
-        <div class="foot-col"><h5>Navigate</h5><a href="index.html#about">About</a><a href="index.html#work">Work</a><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a></div>
-        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="highlights.html">Highlights</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="foot-col"><h5>Navigate</h5><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a></div>
+        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
   </div>
   <div class="foot-wordmark" aria-hidden="true">Create with Gera</div>
   <div class="wrap">
-    <div class="foot-bottom"><span>© 2026 Gera Guerrero. All rights reserved.</span><span>Designed &amp; built by Gera</span></div>
+    <div class="foot-bottom"><span>© 2026 Gera Guerrero. All rights reserved.</span><span>Designed by Gera</span></div>
   </div>
 </footer>
 
@@ -484,32 +589,9 @@
   const onScroll=()=>{const h=document.documentElement;const sc=h.scrollTop/(h.scrollHeight-h.clientHeight);prog.style.transform='scaleX('+sc+')'};
   document.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  function startEntrance(){
+  (function entrance(){
     const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -30px 0px'});
     document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i,4)*0.05)+'s';io.observe(el)});
-  }
-
-  (function pageLoader(){
-    const loader=document.getElementById('loader');
-    if(!loader){startEntrance();return;}
-    document.body.classList.add('loading');
-    const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const minWait=reduce?0:450;
-    const start=Date.now();
-    function reveal(){
-      const wait=Math.max(0,minWait-(Date.now()-start));
-      setTimeout(()=>{
-        document.body.classList.remove('loading');
-        loader.classList.add('hide');
-        startEntrance();
-        let done=false;
-        const cleanup=()=>{if(done)return;done=true;loader.remove()};
-        loader.addEventListener('transitionend',cleanup,{once:true});
-        setTimeout(cleanup,700);
-      },wait);
-    }
-    const fontsReady=(document.fonts&&document.fonts.ready)?document.fonts.ready.catch(()=>{}):Promise.resolve();
-    Promise.race([fontsReady,new Promise(res=>setTimeout(res,2200))]).then(reveal);
   })();
 
   (function mobileMenu(){
@@ -526,29 +608,60 @@
   })();
 
   (function projectFilter(){
-    const buttons=document.querySelectorAll('.filter-btn');
-    const entries=document.querySelectorAll('.proj-entry');
-    const valid=['landing-page','dashboard','website','app','branding','logo','ecommerce-promotion','social-media-content','event-graphics','invitations'];
-    if(!buttons.length||!entries.length)return;
-    function applyFilter(cat){
-      entries.forEach(entry=>{
-        const show=cat==='all'||entry.dataset.category===cat;
-        entry.style.display=show?'':'none';
-        if(show)entry.classList.add('in');
+    const buttons=[...document.querySelectorAll('.filter-btn')];
+    const entries=[...document.querySelectorAll('.proj-entry')];
+    const groups=[...document.querySelectorAll('.proj-group')];
+    const subRows=[...document.querySelectorAll('.filter-sub')];
+    const empty=document.querySelector('.proj-empty');
+    if(!buttons.length)return;
+    const groupOf={};
+    entries.forEach(e=>{groupOf[e.dataset.category]=e.dataset.group});
+    // counts on every chip
+    buttons.forEach(b=>{
+      const f=b.dataset.filter;
+      const n=f==='all'?entries.length:entries.filter(e=>e.dataset.group===f||e.dataset.category===f).length;
+      const c=document.createElement('span');c.className='filter-count';c.textContent=n;b.appendChild(c);
+      if(n===0&&b.classList.contains('sub'))b.hidden=true;
+    });
+    function applyFilter(f){
+      const isGroup=f==='uiux'||f==='graphic';
+      const parent=f==='all'?null:(isGroup?f:groupOf[f]);
+      entries.forEach(e=>{
+        const show=f==='all'||e.dataset.group===f||e.dataset.category===f;
+        e.hidden=!show;
+        if(show)e.classList.add('in');
       });
+      groups.forEach(g=>{g.hidden=!g.querySelector('.proj-entry:not([hidden])')});
+      if(empty)empty.hidden=entries.some(e=>!e.hidden);
+      subRows.forEach(r=>{r.hidden=r.dataset.parent!==parent});
       buttons.forEach(b=>{
-        const active=b.dataset.filter===cat;
-        b.classList.toggle('active',active);
-        b.setAttribute('aria-selected',active?'true':'false');
+        const on=b.dataset.filter===f||(b.dataset.filter===parent&&!b.classList.contains('sub'));
+        b.classList.toggle('active',on);
+        b.setAttribute('aria-pressed',on?'true':'false');
       });
     }
     buttons.forEach(b=>b.addEventListener('click',()=>{
-      applyFilter(b.dataset.filter);
-      const url=b.dataset.filter==='all'?location.pathname:location.pathname+'#'+b.dataset.filter;
-      history.replaceState(null,'',url);
+      const f=b.dataset.filter;
+      // clicking an active sub-filter goes back to its group
+      const target=(b.classList.contains('sub')&&b.getAttribute('aria-pressed')==='true')?groupOf[f]:f;
+      applyFilter(target);
+      history.replaceState(null,'',target==='all'?location.pathname:location.pathname+'#'+target);
     }));
-    const hash=location.hash.replace('#','');
-    applyFilter(valid.includes(hash)?hash:'all');
+    const hash=decodeURIComponent(location.hash.replace('#',''));
+    // old links (#web-design / #graphic-design) still work
+    const alias={'web-design':'uiux','graphic-design':'graphic'};
+    const h=alias[hash]||hash;
+    const known=buttons.some(b=>b.dataset.filter===h);
+    applyFilter(known?h:'all');
+    window.addEventListener('hashchange',()=>{const x=location.hash.replace('#','');applyFilter(alias[x]||(buttons.some(b=>b.dataset.filter===x)?x:'all'))});
+  })();
+
+  (function viewLabels(){
+    document.querySelectorAll('.gallery-open').forEach(btn=>{
+      const media=btn.closest('.proj-entry')?.querySelector('.proj-media[data-gallery]');
+      if(!media)return;
+      try{const n=JSON.parse(media.dataset.gallery).length;btn.textContent=n>1?'View '+n+' designs':'View design'}catch(e){}
+    });
   })();
 
   (function lightbox(){
@@ -557,22 +670,23 @@
     const openButtons=document.querySelectorAll('.gallery-open');
     if(!lb||(!triggers.length&&!openButtons.length))return;
     const img=lb.querySelector('.lightbox-img');
+    const caption=lb.querySelector('.lightbox-caption');
     const prevBtn=lb.querySelector('.lightbox-prev');
     const nextBtn=lb.querySelector('.lightbox-next');
     const closeBtn=lb.querySelector('.lightbox-close');
     const countEl=lb.querySelector('.lightbox-count');
     const thumbsEl=lb.querySelector('.lightbox-thumbs');
-    let images=[],idx=0,lastFocus=null;
+    let images=[],idx=0,lastFocus=null,title='';
 
     function buildThumbs(){
       thumbsEl.innerHTML='';
       if(images.length<2){thumbsEl.hidden=true;return}
       thumbsEl.hidden=false;
       images.forEach((src,i)=>{
-        const t=document.createElement('img');
-        t.src=src;
-        t.alt='';
-        t.loading='lazy';
+        const t=document.createElement('button');
+        t.type='button';t.className='lightbox-thumb';t.setAttribute('aria-label','Show image '+(i+1));
+        const ti=document.createElement('img');ti.src=src;ti.alt='';ti.loading='lazy';
+        t.appendChild(ti);
         t.addEventListener('click',()=>show(i));
         thumbsEl.appendChild(t);
       });
@@ -581,17 +695,21 @@
       idx=(i+images.length)%images.length;
       img.src=images[idx];
       const multi=images.length>1;
+      img.alt=title+(multi?', image '+(idx+1)+' of '+images.length:'');
+      caption.textContent=title;
       countEl.textContent=multi?(idx+1)+' / '+images.length:'';
+      countEl.hidden=!multi;
       prevBtn.hidden=!multi;
       nextBtn.hidden=!multi;
       Array.from(thumbsEl.children).forEach((t,i2)=>{
         t.classList.toggle('active',i2===idx);
         if(i2===idx)t.scrollIntoView({block:'nearest',inline:'center'});
       });
+      // preload the next image
+      if(multi){const n=new Image();n.src=images[(idx+1)%images.length]}
     }
-    function open(gallery,alt){
-      images=gallery;
-      img.alt=alt||'';
+    function open(gallery,name){
+      images=gallery;title=name||'';
       lastFocus=document.activeElement;
       buildThumbs();
       show(0);
@@ -610,14 +728,14 @@
       try{gallery=JSON.parse(el.dataset.gallery)}catch(err){return null}
       return gallery&&gallery.length?gallery:null;
     }
+    function titleFor(el){const h=el.closest('.proj-entry')?.querySelector('h3');return h?h.textContent.trim():''}
 
     triggers.forEach(el=>{
       el.addEventListener('click',e=>{
         const gallery=galleryFrom(el);
         if(!gallery)return;
         e.preventDefault();
-        const altSource=el.querySelector('img');
-        open(gallery,altSource?altSource.alt:'');
+        open(gallery,titleFor(el));
       });
     });
     openButtons.forEach(btn=>{
@@ -626,19 +744,30 @@
         if(!media)return;
         const gallery=galleryFrom(media);
         if(!gallery)return;
-        const altSource=media.querySelector('img');
-        open(gallery,altSource?altSource.alt:'');
+        open(gallery,titleFor(media));
       });
     });
     prevBtn.addEventListener('click',()=>show(idx-1));
     nextBtn.addEventListener('click',()=>show(idx+1));
     closeBtn.addEventListener('click',close);
     lb.addEventListener('click',e=>{if(e.target===lb)close()});
+    // swipe on touch screens
+    let sx=null;
+    lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+    lb.addEventListener('touchend',e=>{if(sx===null||images.length<2)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(idx+(dx<0?1:-1));sx=null});
     document.addEventListener('keydown',e=>{
       if(lb.hidden)return;
       if(e.key==='Escape')close();
       if(e.key==='ArrowLeft')show(idx-1);
       if(e.key==='ArrowRight')show(idx+1);
+      if(e.key==='Tab'){
+        // keep focus inside the preview
+        const f=[...lb.querySelectorAll('button:not([hidden])')].filter(b=>b.offsetParent!==null);
+        if(!f.length)return;
+        const first=f[0],last=f[f.length-1];
+        if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+        else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+      }
     });
   })();
 </script>

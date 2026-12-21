@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gera Guerrero · Product Designer &amp; Builder</title>
-<meta name="description" content="Product Designer &amp; Builder. I design and code software for the way people actually live, not just how it looks on a Figma canvas.">
+<title>Gera Guerrero · UI/UX &amp; Graphic Designer</title>
+<meta name="description" content="Gera Guerrero is a UI/UX and graphic designer in the Philippines, designing websites, apps, brands, and graphics that people understand at a glance.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,7 +64,7 @@
   .hero{position:relative;min-height:calc(100vh - 57px);display:flex;align-items:center;justify-content:center;padding:80px 0;text-align:center;overflow:hidden;background:radial-gradient(120% 90% at 50% -10%,var(--off) 0%,var(--white) 42%,var(--white) 100%)}
   .hero-photo{position:absolute;inset:0;z-index:0;display:none;background:var(--off) center center/cover no-repeat;animation:heroZoom 26s ease-in-out infinite alternate}
   @keyframes heroZoom{0%{transform:scale(1)}100%{transform:scale(1.05)}}
-  @media(min-width:760px){.hero-photo{display:block;background-image:url("assets/hero/HERO.png");background-position:center 32%;background-size:cover}}
+  @media(min-width:760px){.hero-photo{display:block;background-image:url("assets/hero/HERO.webp");background-position:center 32%;background-size:cover}}
   @media(prefers-reduced-motion:reduce){.hero-photo{animation:none}}
   .hero-wrap{position:relative;z-index:2;padding-bottom:0}
   .eyebrow{font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--pink-ink);margin-bottom:14px;letter-spacing:.01em;text-transform:uppercase}
@@ -119,6 +119,19 @@
   .ccard-btn.full{width:100%}
   .ccard.static{cursor:default}
 
+
+  .work-sub{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 28px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .work-sub h3{font-family:var(--hand);font-size:clamp(2rem,3.6vw,2.8rem);font-weight:700;line-height:1;color:var(--black)}
+  .work-sub .link-arrow{color:var(--accent-ink);font-size:15px}
+  .work-grid + .work-sub{margin-top:88px}
+  .gfx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .gcard{display:flex;flex-direction:column;gap:10px}
+  .gcard-img{display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:var(--white);border:1px solid var(--line)}
+  .gcard-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease)}
+  .gcard:hover .gcard-img img{transform:scale(1.05)}
+  .gcard-title{font-size:15px;font-weight:600;color:var(--ink)}
+  .work-more{text-align:center;margin-top:56px}
+  @media(max-width:700px){.gfx-grid{grid-template-columns:1fr 1fr;gap:14px}.gcard-title{font-size:13.5px}}
   /* SERVICES */
   .services{background:var(--accent-ink);border-bottom:1px solid var(--line);color:var(--white)}
   .services .sec-num{color:rgba(255,255,255,.85)}
@@ -227,10 +240,6 @@
 </head>
 <body>
 <noscript><style>#loader{display:none}</style></noscript>
-<div id="loader" aria-hidden="true">
-  <img src="assets/logo.svg" alt="" class="loader-mark">
-  <div class="loader-bar"><i></i></div>
-</div>
 <div id="progress"></div>
 
 <nav>
@@ -238,8 +247,13 @@
     <a href="#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
       <a href="#top">Home</a>
-      <a href="projects.html">Projects</a>
-      <a href="highlights.html">Highlights</a>
+      <div class="nav-dropdown">
+        <a href="projects.html" class="nav-dropdown-toggle">Projects <svg class="nav-caret" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-dropdown-menu">
+          <a href="projects.html#uiux">UI/UX Design</a>
+          <a href="projects.html#graphic">Graphic Design</a>
+        </div>
+      </div>
       <a href="resume.html">Resume</a>
       <a href="#contact" class="nav-cta">Create</a>
     </div>
@@ -250,12 +264,12 @@
 <header class="hero" id="top">
   <div class="hero-photo" aria-hidden="true"></div>
   <div class="wrap hero-wrap">
-    <p class="eyebrow reveal">Product Designer &amp; Builder · Philippines</p>
+    <p class="eyebrow reveal">UI/UX &amp; Graphic Designer · Philippines</p>
     <h1 class="hero-title reveal"><span class="sr-only">Create with Gera</span><span class="type-wrap" aria-hidden="true">Create with <span class="hl">Gera</span></span></h1>
-    <p class="hero-sub reveal">I design and code software for the way people actually live, not just how it looks on a Figma canvas.</p>
+    <p class="hero-sub reveal">I design websites, apps, brands, and graphics that people understand at a glance and enjoy using.</p>
     <div class="hero-ctas reveal">
       <a href="#contact" class="btn btn-primary">Start a project</a>
-      <a href="#work" class="btn btn-outline">See selected work</a>
+      <a href="projects.html" class="btn btn-outline">See my work</a>
     </div>
   </div>
 </header>
@@ -267,7 +281,7 @@
       <div class="about-photo empty reveal">
         <!-- STEP 1: put your photo file next to this HTML (e.g. a folder "images/").
              STEP 2: set the src below to its path, e.g. src="images/gera.jpg" -->
-        <img src="assets/about-me/gera.png" alt="Portrait of Gera"
+        <img src="assets/about-me/gera.webp" alt="Portrait of Gera"
              onload="if(this.getAttribute('src')){this.parentNode.classList.remove('empty')}"
              onerror="this.parentNode.classList.add('empty')">
         <span class="photo-hint">
@@ -278,16 +292,16 @@
       </div>
       <div class="about-text reveal">
         <span class="sec-num">01 · About Me</span>
-        <h2>A designer who builds past <em>export.</em></h2>
-        <p>Most designs look flawless until someone has to write the code or a real person tries to tap a button on a spotty mobile connection. I bridge that gap because I do both.</p>
-        <p>I'm Gera, a UX/UI designer and product builder based in the Philippines. I care about what makes software intuitive, focusing on clean architecture, friction-free flows, and the small design decisions users never notice but always feel.</p>
-        <p>When I built OurSpace, a private writing studio for Filipino storytellers, I took it from messy research notes all the way to 1,000+ active writers in its first week. Whether it's a high-converting landing page or a complex web app, I bring that same ship-it grit to every project.</p>
+        <h2>Designing for screens <em>and print.</em></h2>
+        <p>I'm Gera, a UI/UX and graphic designer based in Baler, Aurora. On screen, I design websites, apps, and dashboards for brands like Abenson. On paper and on the feed, I design logos, campaigns, festival collateral, and wedding invitations.</p>
+        <p>Both kinds of work start the same way: figuring out who will look at it and what they need to understand first. Then I sweat the details people never notice but always feel, like spacing, hierarchy, and type that reads well at any size.</p>
+        <p>My own product, OurSpace, is a private writing studio for Filipino storytellers. I designed it from research notes to final screens, and 860 writers joined in its first week.</p>
       </div>
     </div>
     <div class="about-caps reveal">
-      <div class="cap-block"><h4>Design</h4><div class="cap-chips"><span class="chip">Figma</span><span class="chip">Wireframing</span><span class="chip">UX Flows</span><span class="chip">UI / Dashboard</span><span class="chip">Adobe InDesign</span><span class="chip">Photoshop</span><span class="chip">Lightroom</span><span class="chip">Procreate</span><span class="chip">Canva</span></div></div>
-      <div class="cap-block"><h4>Code</h4><div class="cap-chips"><span class="chip">React</span><span class="chip">HTML/CSS/JS</span><span class="chip">PostgreSQL</span><span class="chip">GitHub</span></div></div>
-      <div class="cap-block"><h4>Product Strategy</h4><div class="cap-chips"><span class="chip">MVP Planning</span><span class="chip">Feature Mapping</span><span class="chip">Journey Mapping</span><span class="chip">Launch Strategy</span></div></div>
+      <div class="cap-block"><h4>UI/UX Design</h4><div class="cap-chips"><span class="chip">User Research</span><span class="chip">User Flows</span><span class="chip">Wireframing</span><span class="chip">Prototyping</span><span class="chip">UI Design</span><span class="chip">Dashboards</span><span class="chip">Design Systems</span></div></div>
+      <div class="cap-block"><h4>Graphic &amp; Brand</h4><div class="cap-chips"><span class="chip">Brand Identity</span><span class="chip">Logo Design</span><span class="chip">Social Media Graphics</span><span class="chip">E-commerce Ads</span><span class="chip">Editorial Layout</span><span class="chip">Print &amp; Packaging</span><span class="chip">Invitations</span></div></div>
+      <div class="cap-block"><h4>Tools</h4><div class="cap-chips"><span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Adobe InDesign</span><span class="chip">Lightroom</span><span class="chip">Procreate</span><span class="chip">Canva</span></div></div>
     </div>
   </div>
 </section>
@@ -297,32 +311,43 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-num">02 · Selected Work</span>
-      <h2 class="sec-title">Built for the real world.</h2>
-      <p class="sec-intro">Live platforms, client products, and community initiatives, each solving a messy problem with a clean result.</p>
+      <h2 class="sec-title">Designed for real people.</h2>
+      <p class="sec-intro">A few favorites from both sides of my work: interfaces people use every day, and graphics made to be noticed.</p>
     </div>
+    <div class="work-sub reveal"><h3>UI/UX Design</h3><a href="projects.html#uiux" class="link-arrow">All UI/UX projects →</a></div>
     <div class="work-grid reveal">
       <div class="ccard static">
-        <div class="ccard-top device"><span class="ccard-index">01 / 02</span><img src="assets/featured-projects/ourspace.png" alt="OurSpace product mockup" loading="lazy"></div>
+        <div class="ccard-top device"><span class="ccard-index">01 / 02</span><img src="assets/featured-projects/ourspace.webp" alt="OurSpace product mockup" loading="lazy"></div>
         <div class="ccard-body">
           <h3>OurSpace Writing Platform</h3>
-          <p>Before OurSpace, local writers were juggling six apps just to draft a chapter. I built them a dedicated studio to write in, reaching 1,000+ users in its first week.</p>
+          <p>Local writers were juggling five apps just to draft a chapter. I designed one calm studio for all of it, and 860 writers joined in the first week.</p>
           <div class="ccard-btns">
-            <a class="ccard-btn primary" href="https://ourwriting.space/" target="_blank" rel="noopener">Web App</a>
-            <a class="ccard-btn ghost" href="https://ourspace.espasyo.org/" target="_blank" rel="noopener">Website</a>
+            <a class="ccard-btn primary" href="case-ourspace.html">Read case study</a>
+            <a class="ccard-btn ghost" href="https://ourwriting.space/" target="_blank" rel="noopener">Web app ↗</a>
           </div>
         </div>
       </div>
       <div class="ccard static">
-        <div class="ccard-top device"><span class="ccard-index">02 / 02</span><img src="assets/featured-projects/sikat.png" alt="Síkat-Aurora Inc. website mockup" loading="lazy"></div>
+        <div class="ccard-top device"><span class="ccard-index">02 / 02</span><img src="assets/featured-projects/sikat.webp" alt="Síkat-Aurora Inc. website mockup" loading="lazy"></div>
         <div class="ccard-body">
           <h3>Síkat-Aurora Inc.</h3>
-          <p>A youth literacy nonprofit in Baler, Aurora. Re-architected so community supporters have three frictionless paths to take action by volunteering, donating, or sponsoring.</p>
+          <p>A youth literacy nonprofit in Baler, Aurora. I organized the site around three clear ways to help: volunteer, donate, or sponsor.</p>
           <div class="ccard-btns">
-            <a class="ccard-btn primary full" href="https://sikataurora.org/" target="_blank" rel="noopener">Live website</a>
+            <a class="ccard-btn primary full" href="https://sikataurora.org/" target="_blank" rel="noopener">Live website ↗</a>
           </div>
         </div>
       </div>
     </div>
+    <div class="work-sub reveal"><h3>Graphic Design</h3><a href="projects.html#graphic" class="link-arrow">All graphic projects →</a></div>
+    <div class="gfx-grid reveal">
+      <a class="gcard" href="projects.html#social-media-content"><span class="gcard-img"><img src="assets/graphic-designs/covers/icare.jpg" alt="ICARE Families Instagram post" loading="lazy" decoding="async"></span><span class="gcard-title">ICARE Families · Social Media</span></a>
+      <a class="gcard" href="projects.html#branding"><span class="gcard-img"><img src="assets/graphic-designs/covers/roebs-cup.jpg" alt="Roeb's Cup cafe branding" loading="lazy" decoding="async"></span><span class="gcard-title">Roeb's Cup · Branding</span></a>
+      <a class="gcard" href="projects.html#event-graphics"><span class="gcard-img"><img src="assets/graphic-designs/covers/baysinn.jpg" alt="Bay's Inn festival graphics" loading="lazy" decoding="async"></span><span class="gcard-title">Bay's Inn Festival · Events</span></a>
+      <a class="gcard" href="projects.html#invitations"><span class="gcard-img"><img src="assets/graphic-designs/covers/wedding.jpg" alt="Wedding invitation suite" loading="lazy" decoding="async"></span><span class="gcard-title">Wedding Invitation Suite</span></a>
+      <a class="gcard" href="projects.html#ecommerce-promotion"><span class="gcard-img"><img src="assets/graphic-designs/covers/urbantech.jpg" alt="Urbantech product ad" loading="lazy" decoding="async"></span><span class="gcard-title">Urbantech · E-commerce Ads</span></a>
+      <a class="gcard" href="projects.html#logo"><span class="gcard-img"><img src="assets/graphic-designs/covers/logos.jpg" alt="Síkat-Aurora logo" loading="lazy" decoding="async"></span><span class="gcard-title">Síkat-Aurora · Logo</span></a>
+    </div>
+    <div class="work-more reveal"><a href="projects.html" class="btn btn-outline">See all projects</a></div>
   </div>
 </section>
 
@@ -331,8 +356,8 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-num">03 · Services</span>
-      <h2 class="sec-title">What we can build together.</h2>
-      <p class="sec-intro">From first concept to production-ready interface, here is how I help bring your vision to life.</p>
+      <h2 class="sec-title">What we can create together.</h2>
+      <p class="sec-intro">From a first sketch to final files, here is how I can help your brand look and work the way it should.</p>
     </div>
     <div class="services-grid reveal">
       <div class="svc">
@@ -349,19 +374,19 @@
 
       <div class="svc">
         <h3>Landing Page</h3>
-        <p class="svc-desc">Fast, focused, high-converting pages built with intentional hierarchy and one clear job, turning visitors into believers.</p>
+        <p class="svc-desc">Focused pages with one clear job and a layout that leads visitors straight to it.</p>
         <a href="#contact" class="svc-cta" data-svc="Landing Page Design">Start a landing page →</a>
       </div>
 
       <div class="svc">
         <h3>Website</h3>
-        <p class="svc-desc">Full-scale, responsive websites that tell your story clearly, load effortlessly, and hand off cleanly to developers.</p>
+        <p class="svc-desc">Responsive website designs that tell your story clearly, with organized Figma files your developer can build from.</p>
         <a href="#contact" class="svc-cta" data-svc="Website Design">Start a website →</a>
       </div>
 
       <div class="svc">
         <h3>App</h3>
-        <p class="svc-desc">From rough problem statement to clickable prototype, complete with intuitive user journeys and a dev-ready UI kit.</p>
+        <p class="svc-desc">From a rough idea to a clickable prototype, with clear user flows and a UI kit ready for handoff.</p>
         <a href="#contact" class="svc-cta" data-svc="App Design">Start an app →</a>
       </div>
 
@@ -379,16 +404,16 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-num">04 · Process</span>
-      <h2 class="sec-title">From messy problem to shipped product.</h2>
+      <h2 class="sec-title">From rough idea to final design.</h2>
       <p class="sec-intro">No black-box mystery. No bloated timelines. Just a clear, collaborative roadmap from day one.</p>
     </div>
     <div class="proc-grid reveal">
-      <div class="proc-cell"><div class="proc-num">01</div><h3>Discover</h3><p>We unpack user frustrations, technical constraints, and what success truly looks like.</p></div>
-      <div class="proc-cell"><div class="proc-num">02</div><h3>Blueprint</h3><p>We map user journeys, site architecture, and wireframes so every screen has an undeniable reason to exist.</p></div>
-      <div class="proc-cell"><div class="proc-num">03</div><h3>Design</h3><p>I craft interactive prototypes in Figma with intentional typography, accessible contrast, and living design tokens.</p></div>
-      <div class="proc-cell"><div class="proc-num">04</div><h3>Refine</h3><p>We pressure-test the experience against real-world tasks and sharpen the details together.</p></div>
-      <div class="proc-cell"><div class="proc-num">05</div><h3>Build</h3><p>I write the frontend code or collaborate directly with your engineers so the live build matches the design perfectly.</p></div>
-      <div class="proc-cell"><div class="proc-num">06</div><h3>Support</h3><p>Software is never truly finished on launch day. I stay close post-launch to smooth out quirks and help plan next iterations.</p></div>
+      <div class="proc-cell"><div class="proc-num">01</div><h3>Discover</h3><p>We talk through your goals, your audience, and what success looks like.</p></div>
+      <div class="proc-cell"><div class="proc-num">02</div><h3>Blueprint</h3><p>I map user flows, page structure, and wireframes, or moodboards for brand work, so every piece has a clear purpose.</p></div>
+      <div class="proc-cell"><div class="proc-num">03</div><h3>Design</h3><p>I design the final look in Figma or Adobe: type, color, layout, and interactive prototypes.</p></div>
+      <div class="proc-cell"><div class="proc-num">04</div><h3>Refine</h3><p>We review it against real tasks and real screens, and polish the details together.</p></div>
+      <div class="proc-cell"><div class="proc-num">05</div><h3>Handoff</h3><p>You get organized Figma files, specs, and print-ready exports, and I stay in touch with your developer or printer so the result matches the design.</p></div>
+      <div class="proc-cell"><div class="proc-num">06</div><h3>Support</h3><p>After launch, I help with fixes, new pages, and fresh campaign graphics as your brand grows.</p></div>
     </div>
   </div>
 </section>
@@ -397,8 +422,8 @@
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="reveal">
-      <h2>Have a problem worth solving? <em>Let's build it.</em></h2>
-      <p class="sub">Whether it's a rough idea on a tissue or an app ready for an overhaul, tell me what you're making. I'll get back to you within 24 to 48 hours.</p>
+      <h2>Have something in mind? <em>Let's create it.</em></h2>
+      <p class="sub">Whether it's a logo, a landing page, or a full app redesign, tell me what you're making. I'll get back to you within 24 to 48 hours.</p>
     </div>
     <form class="form reveal" id="contactForm" novalidate>
       <div class="field-row"><div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" placeholder="Jane Cruz" required></div><div class="field"><label for="cf-email">Email address</label><input id="cf-email" name="email" type="email" placeholder="you@email.com" required></div></div>
@@ -406,7 +431,7 @@
       <div class="field-row"><div class="field"><label for="projType">Project type</label><select id="projType" name="projectType"><option>Brand Kit</option><option>Social Media Templates</option><option>Landing Page Design</option><option>Website Design</option><option>App Design</option><option>Merchandise Design</option></select></div><div class="field"><label for="cf-budget">Budget range</label><select id="cf-budget" name="budget"><option>₱5,000 – ₱10,000</option><option>₱10,000 – ₱20,000</option><option>₱20,000 – ₱50,000</option><option>₱50,000 – ₱100,000</option><option>Custom</option></select></div></div>
       <div class="field" id="cf-budget-custom-wrap" hidden><label for="cf-budget-custom">Your custom budget</label><input id="cf-budget-custom" name="budgetCustom" type="text" placeholder="e.g. ₱120,000 or a range"></div>
       <div class="field-row"><div class="field"><label for="cf-contact-method">Preferred contact method</label><select id="cf-contact-method" name="contactMethod"><option>Email</option><option>WhatsApp</option><option>Viber</option><option>Messenger</option></select></div><div class="field"><label for="cf-contact-value">Your number / username</label><input id="cf-contact-value" name="contactValue" type="text" placeholder="e.g. +63 9XX XXX XXXX or @username"></div></div>
-      <div class="field"><label for="cf-message">Project description</label><textarea id="cf-message" name="message" placeholder="Tell me about what you're building and who it's for." required></textarea></div>
+      <div class="field"><label for="cf-message">Project description</label><textarea id="cf-message" name="message" placeholder="Tell me what you're making and who it's for." required></textarea></div>
       <button type="submit" class="btn btn-primary">Send project inquiry</button>
       <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
     </form>
@@ -420,16 +445,16 @@
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand"><a href="#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>Product Designer &amp; Builder. Designing and engineering software, websites, and digital systems for founders who want to ship.</p></div>
+      <div class="foot-brand"><a href="#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
       <div class="foot-links">
-        <div class="foot-col"><h5>Navigate</h5><a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
-        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="highlights.html">Highlights</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="foot-col"><h5>Navigate</h5><a href="#about">About</a><a href="projects.html">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
   </div>
   <div class="foot-wordmark" aria-hidden="true">Create with Gera</div>
   <div class="wrap">
-    <div class="foot-bottom"><span>© 2026 Gera Guerrero. All rights reserved.</span><span>Designed &amp; built by Gera</span></div>
+    <div class="foot-bottom"><span>© 2026 Gera Guerrero. All rights reserved.</span><span>Designed by Gera</span></div>
   </div>
 </footer>
 
