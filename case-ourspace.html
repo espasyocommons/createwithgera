@@ -122,6 +122,86 @@
   .foot-bottom{max-width:1080px;margin:0 auto;padding:0 40px;display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);font-size:13px;color:rgba(255,255,255,.82);flex-wrap:wrap;gap:10px}
 
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+  /* ---- case study v2 ---- */
+  .wrap.wide{max-width:1080px}
+  .case-hero{padding:72px 0 0}
+  .case-title{margin-bottom:14px}
+  .case-sub{margin-bottom:26px;font-size:1.25rem;color:var(--ink)}
+  .case-cta-group{margin-bottom:44px}
+  .case-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:40px}
+  .case-meta div{padding:18px 20px 18px 0}
+  .case-meta div+div{padding-left:20px;border-left:1px solid var(--line)}
+  .case-meta dt{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-mute);margin-bottom:6px}
+  .case-meta dd{font-size:15px;font-weight:600;color:var(--ink);line-height:1.4}
+  .case-hero-img{border-radius:16px;border-bottom:1px solid var(--line)}
+  .case-hero-img img{max-height:560px;object-fit:cover;object-position:top center}
+  .case-stats{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0}
+  .case-stats li{background:var(--accent-wash);border-radius:14px;padding:20px 20px 18px}
+  .case-stats strong{display:block;font-size:2rem;font-weight:800;letter-spacing:-.03em;color:var(--accent-ink);line-height:1.1}
+  .case-stats span{font-size:14px;color:var(--ink);line-height:1.35}
+
+  .case-body{padding:72px 0 110px}
+  .case-layout{display:grid;grid-template-columns:180px 1fr;gap:64px;align-items:start}
+  .case-toc{position:sticky;top:88px;display:flex;flex-direction:column;gap:2px}
+  .case-toc p{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-mute);margin-bottom:10px}
+  .case-toc a{font-size:14.5px;color:var(--grey);padding:7px 0 7px 14px;border-left:2px solid var(--line);transition:color .2s,border-color .2s}
+  .case-toc a:hover{color:var(--ink)}
+  .case-toc a.on{color:var(--accent-ink);border-color:var(--accent-ink);font-weight:600}
+  .case-content{max-width:720px;min-width:0}
+  .case-section{scroll-margin-top:80px;padding:56px 0}
+  .case-section h2{font-size:2rem;margin-bottom:14px}
+  .case-section p{color:var(--grey)}
+  .case-lead{font-size:1.2rem!important;color:var(--ink)!important;line-height:1.5!important;font-weight:500}
+
+  .case-tldr{background:var(--off);border:1px solid var(--line);border-left:4px solid var(--accent-ink);border-radius:14px;padding:24px 28px}
+  .case-tldr h2{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:8px;font-weight:500}
+  .case-tldr p{font-size:17px;color:var(--ink);line-height:1.6}
+
+  .tool-row{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+  .tool-row span{display:flex;flex-direction:column;font-size:14.5px;font-weight:600;color:var(--ink);background:var(--white);border:1px dashed var(--grey-2);border-radius:12px;padding:10px 14px}
+  .tool-row small{font-size:12.5px;font-weight:400;color:var(--grey)}
+  .case-quote{font-family:var(--hand);font-size:clamp(1.7rem,3vw,2.2rem);line-height:1.15;color:var(--pink-ink);border-left:3px solid var(--pink);padding-left:20px;margin:8px 0 0}
+
+  .goal-grid{list-style:none;counter-reset:g;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  .goal-grid li{counter-increment:g;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+  .goal-grid li::before{content:counter(g,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--accent-ink)}
+  .goal-grid strong{font-size:16px;color:var(--black)}
+  .goal-grid span{font-size:14.5px;color:var(--grey);line-height:1.5}
+
+  .insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+  .insight{border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+  .insight p{font-size:15px!important;color:var(--ink)!important;margin-bottom:14px!important;flex:1}
+  .insight-label{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey-mute);margin-bottom:6px}
+  .insight-label.to{padding-top:12px;border-top:1px solid var(--line);color:var(--green-ink)}
+  .insight strong{font-size:16px;color:var(--green-ink)}
+
+  .space-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 24px}
+  .space{background:var(--off);border-radius:14px;padding:20px}
+  .space-tag{display:inline-block;font-size:12px;font-weight:700;color:var(--pink-ink);background:var(--pink-wash);border-radius:100px;padding:3px 10px;margin-bottom:10px}
+  .space h3{font-size:18px;font-weight:700;color:var(--black);margin-bottom:6px}
+  .space p{font-size:14.5px!important;margin:0!important;line-height:1.55!important}
+  .feature-callout{background:var(--accent-ink);color:#fff;border-radius:18px;padding:28px 30px}
+  .feature-callout .case-num{color:var(--accent-bright)}
+  .feature-callout h3{font-family:var(--hand);font-size:2.4rem;line-height:1;margin-bottom:10px}
+  .feature-callout p{color:rgba(255,255,255,.9)!important;margin:0!important}
+
+  .result-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 22px}
+  .result-row div{border:1px solid var(--line);border-radius:14px;padding:22px}
+  .result-row strong{display:block;font-size:2.6rem;font-weight:800;letter-spacing:-.03em;color:var(--green-ink);line-height:1}
+  .result-row span{font-size:15px;color:var(--grey)}
+  .case-next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:40px;border-top:1px solid var(--line)}
+
+  @media(max-width:900px){
+    .case-layout{grid-template-columns:1fr;gap:0}
+    .case-toc{display:none}
+    .case-meta{grid-template-columns:1fr 1fr}
+    .case-meta div:nth-child(3){padding-left:0;border-left:none}
+    .case-meta div:nth-child(n+3){border-top:1px solid var(--line)}
+    .case-stats{grid-template-columns:1fr 1fr}
+    .insight-grid,.space-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:560px){.goal-grid,.result-row{grid-template-columns:1fr}.case-stats strong{font-size:1.6rem}}
 </style>
 </head>
 <body>
@@ -132,7 +212,8 @@
   <div class="nav-inner">
     <a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
-      <a href="projects.html">← All Projects</a>
+      <a href="index.html#top">Home</a>
+      <a href="projects.html">Projects</a>
       <a href="resume.html">Resume</a>
       <a href="index.html#contact" class="nav-cta">Create</a>
     </div>
@@ -141,76 +222,125 @@
 </nav>
 
 <header class="case-hero">
-  <div class="wrap">
+  <div class="wrap wide">
     <nav class="case-breadcrumb reveal" aria-label="Breadcrumb">
-      <a href="index.html#top">Home</a><span class="sep">/</span><a href="projects.html">Projects</a><span class="sep">/</span><span class="current">OurSpace</span>
+      <a href="index.html#top">Home</a><span class="sep">/</span><a href="projects.html">Projects</a><span class="sep">/</span><span class="current" aria-current="page">OurSpace</span>
     </nav>
-    <p class="case-eyebrow reveal">Case Study</p>
-    <div class="case-title-row reveal">
-      <h1 class="case-title">OurSpace</h1>
-      <div class="case-cta-group">
-        <a href="https://ourwriting.space/" target="_blank" rel="noopener" class="case-cta primary">Web App</a>
-        <a href="https://ourspace.espasyo.org/" target="_blank" rel="noopener" class="case-cta ghost">Website</a>
-      </div>
-    </div>
+    <p class="case-eyebrow reveal">UI/UX Case Study · Web app</p>
+    <h1 class="case-title reveal">OurSpace</h1>
     <p class="case-sub reveal">A private writing studio for Filipino storytellers, designed around daily writing habits instead of likes and rankings.</p>
-  </div>
-  <div class="wrap" style="max-width:1080px">
-    <div class="case-hero-img reveal"><img src="assets/selected-projects/ourspace.png" alt="OurSpace product screenshot"></div>
+    <div class="case-cta-group reveal">
+      <a href="https://ourwriting.space/" target="_blank" rel="noopener" class="case-cta primary">Open the web app ↗</a>
+      <a href="https://ourspace.espasyo.org/" target="_blank" rel="noopener" class="case-cta ghost">Visit the website ↗</a>
+    </div>
+
+    <dl class="case-meta reveal">
+      <div><dt>My role</dt><dd>Founder &amp; product designer</dd></div>
+      <div><dt>What I did</dt><dd>Research, user flows, UI design, prototyping, testing</dd></div>
+      <div><dt>Timeline</dt><dd>March 2026 to present</dd></div>
+      <div><dt>Platform</dt><dd>Web app for mobile and desktop</dd></div>
+    </dl>
+
+    <div class="case-hero-img reveal"><img src="assets/selected-projects/ourspace.webp" alt="OurSpace writing studio shown on laptop and phone" width="1600" height="1200"></div>
+
+    <ul class="case-stats reveal" aria-label="Results">
+      <li><strong>860</strong><span>writers joined in the first week</span></li>
+      <li><strong>1,000+</strong><span>writers in the community</span></li>
+      <li><strong>5 → 1</strong><span>apps replaced by one studio</span></li>
+      <li><strong>10</strong><span>writers interviewed and tested with</span></li>
+    </ul>
   </div>
 </header>
 
 <div class="case-body">
-  <div class="wrap">
+  <div class="wrap wide case-layout">
 
-    <section class="case-section reveal">
-      <span class="case-num">01 · Problem</span>
-      <h2>Writing under pressure to perform</h2>
-      <p>Most online writing platforms are designed around virality with public view counts, ranking algorithms, and instant comment sections. For emerging writers, authors nursing burnout, or anyone working through messy first drafts, this turns the creative process into exhausting performance anxiety.</p>
-      <p>Writers didn't need another publishing billboard. They needed a private digital sanctuary, a place to outline sprawling worlds, protect fragile works-in-progress, and celebrate daily word counts without exposing raw manuscripts to the internet.</p>
-    </section>
+    <aside class="case-toc" aria-label="On this page">
+      <p>On this page</p>
+      <a href="#problem">Problem</a>
+      <a href="#goals">Goals</a>
+      <a href="#research">Research</a>
+      <a href="#solution">Solution</a>
+      <a href="#results">Results</a>
+    </aside>
 
-    <section class="case-section reveal">
-      <span class="case-num">02 · Objective</span>
-      <h2>What the studio needed to do</h2>
-      <p>Design an all-in-one writing studio that meets five goals.</p>
-      <ul>
-        <li>Unify fragmented writing tools (drafting, chapter outlines, character bibles) into one cohesive flow.</li>
-        <li>Make micro-progress feel rewarding long before a novel is completed.</li>
-        <li>Enable peer accountability and warm encouragement without displaying manuscript contents.</li>
-        <li>Eliminate toxic follower metrics in favor of genuine creative camaraderie.</li>
-        <li>Feel calm and distraction-free on both mobile and desktop.</li>
-      </ul>
-    </section>
+    <div class="case-content">
 
-    <section class="case-section reveal">
-      <span class="case-num">03 · Research</span>
-      <h2>What writers actually needed</h2>
-      <p>Drawing from my own years in the Filipino online writing community, I paired deep user interviews and prototype testing with 10 active fiction writers alongside real-world behavior tracking post-launch.</p>
-      <p>The research crystallized three core human insights.</p>
-      <ul>
-        <li>Writers craved accountability, but feared public judgment on unfinished drafts.</li>
-        <li>Habit formation falters when tools only celebrate completed novels rather than daily paragraphs.</li>
-        <li>Creative communities thrive on shared presence, not leaderboards or competitive clout.</li>
-      </ul>
-      <p>These findings led to three product principles.</p>
-      <p class="case-principles">Progress over output. Presence over performance. Support over comparison.</p>
-    </section>
+      <section class="case-tldr reveal" aria-label="Summary">
+        <h2>In short</h2>
+        <p>Writers were spread across five apps and stressed by public metrics. I designed one calm, private studio where they plan, write, and track progress, with a gentle way to cheer each other on. 860 writers joined in the first week.</p>
+      </section>
 
-    <section class="case-section reveal">
-      <span class="case-num">04 · Solution</span>
-      <h2>Three connected environments</h2>
-      <p>I designed OurSpace as three connected spaces.</p>
-      <ul>
-        <li><strong>My Space</strong> for private writing, chapter management, story structure, character codices, world-building lore, and habit metrics.</li>
-        <li><strong>Writer's Den</strong> for focused writing sessions and personal sprint challenges.</li>
-        <li><strong>Our Space</strong> for sharing session milestones and encouraging other writers without revealing manuscript content.</li>
-      </ul>
-      <p>The signature interaction, <strong>Candle Sessions</strong>, turns writing into a mindful ritual where writers light a virtual candle, track their focus time and output, and choose whether to preserve their progress in private or broadcast their session to inspire peers.</p>
-      <p>860 writers joined in the first week of the soft launch, and the community has grown past 1,000. I keep refining the design from their feedback, especially the mobile experience, onboarding, sign-in, and community features.</p>
-      <div class="case-stat"><p>1,000+ writers · 860 joined in the first week of the soft launch</p></div>
-    </section>
+      <section class="case-section reveal" id="problem">
+        <span class="case-num">01 · Problem</span>
+        <h2>Writing under pressure to perform</h2>
+        <p class="case-lead">Writing platforms reward virality, so unfinished drafts start to feel like a public performance.</p>
+        <p>View counts, rankings, and instant comments turn messy first drafts into a source of anxiety. And the actual work is scattered across tools that were never made for fiction.</p>
+        <div class="tool-row" aria-label="Tools writers juggled">
+          <span>Google Docs<small>drafts</small></span>
+          <span>Spreadsheets<small>outlines</small></span>
+          <span>Messenger<small>character notes</small></span>
+          <span>Twitter<small>beta readers</small></span>
+          <span>Notes apps<small>ideas</small></span>
+        </div>
+        <blockquote class="case-quote">Writers didn't need another publishing billboard. They needed a private place to work.</blockquote>
+      </section>
 
+      <section class="case-section reveal" id="goals">
+        <span class="case-num">02 · Goals</span>
+        <h2>What the studio needed to do</h2>
+        <ol class="goal-grid">
+          <li><strong>One place for everything</strong><span>Drafts, chapter outlines, and character bibles in a single flow.</span></li>
+          <li><strong>Reward small progress</strong><span>Celebrate a daily paragraph, not just a finished novel.</span></li>
+          <li><strong>Support without exposure</strong><span>Let writers cheer each other on without showing manuscripts.</span></li>
+          <li><strong>No follower metrics</strong><span>Replace rankings with real community.</span></li>
+          <li><strong>Calm on every screen</strong><span>Distraction-free on both phone and desktop.</span></li>
+        </ol>
+      </section>
+
+      <section class="case-section reveal" id="research">
+        <span class="case-num">03 · Research</span>
+        <h2>What writers actually needed</h2>
+        <p class="case-lead">I drew on my own years in the Filipino online writing community, then ran interviews and prototype tests with 10 active fiction writers.</p>
+        <div class="insight-grid">
+          <div class="insight"><span class="insight-label">Insight</span><p>Writers want accountability, but fear judgment on unfinished drafts.</p><span class="insight-label to">Principle</span><strong>Presence over performance</strong></div>
+          <div class="insight"><span class="insight-label">Insight</span><p>Habits fade when tools only celebrate finished novels, not daily paragraphs.</p><span class="insight-label to">Principle</span><strong>Progress over output</strong></div>
+          <div class="insight"><span class="insight-label">Insight</span><p>Communities grow through shared presence, not leaderboards.</p><span class="insight-label to">Principle</span><strong>Support over comparison</strong></div>
+        </div>
+      </section>
+
+      <section class="case-section reveal" id="solution">
+        <span class="case-num">04 · Solution</span>
+        <h2>Three connected spaces</h2>
+        <p class="case-lead">Each space has one job, so writers always know where they are and what to do next.</p>
+        <div class="space-grid">
+          <div class="space"><span class="space-tag">Private</span><h3>My Space</h3><p>Write, manage chapters, plan story structure, and keep character and world notes, plus personal habit stats.</p></div>
+          <div class="space"><span class="space-tag">Focus</span><h3>Writer's Den</h3><p>Focused writing sessions and personal sprint challenges.</p></div>
+          <div class="space"><span class="space-tag">Community</span><h3>Our Space</h3><p>Share session milestones and encourage other writers, without ever showing manuscript text.</p></div>
+        </div>
+        <div class="feature-callout">
+          <span class="case-num">Signature feature</span>
+          <h3>Candle Sessions</h3>
+          <p>Writers light a virtual candle to start a session. It tracks focus time and words written, and at the end they choose to keep it private or share it to inspire others. Writing becomes a small daily ritual instead of a performance.</p>
+        </div>
+      </section>
+
+      <section class="case-section reveal" id="results">
+        <span class="case-num">05 · Results</span>
+        <h2>A community that showed up</h2>
+        <div class="result-row">
+          <div><strong>860</strong><span>writers in the first week of the soft launch</span></div>
+          <div><strong>1,000+</strong><span>writers and growing</span></div>
+        </div>
+        <p>I keep refining the design from community feedback, especially the mobile experience, onboarding, sign-in, and community features.</p>
+      </section>
+
+      <div class="case-next reveal">
+        <a href="projects.html" class="case-cta ghost">← All projects</a>
+        <a href="index.html#contact" class="case-cta primary">Start a project with me</a>
+      </div>
+
+    </div>
   </div>
 </div>
 
@@ -270,6 +400,14 @@
     document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!btn.contains(e.target))close()});
     document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
     window.addEventListener('resize',()=>{if(window.innerWidth>640)close()});
+  })();
+
+  (function toc(){
+    const links=[...document.querySelectorAll('.case-toc a')];
+    if(!links.length||!('IntersectionObserver' in window))return;
+    const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('on'));const a=map.get(e.target.id);if(a)a.classList.add('on')}})},{rootMargin:'-40% 0px -55% 0px'});
+    map.forEach((a,id)=>{const el=document.getElementById(id);if(el)io.observe(el)});
   })();
 </script>
 </body>
