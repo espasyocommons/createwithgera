@@ -190,6 +190,11 @@
   .page-card strong{font-size:16px;color:var(--black)}
   .page-card strong::after{content:" \2197";color:var(--accent-ink);font-weight:600}
   .page-card span{font-size:14px;color:var(--grey)}
+  .page-card.multi strong::after{content:none}
+  .page-card.multi:hover{transform:none}
+  .page-links{display:flex;gap:14px;margin-top:6px}
+  .page-links a{font-size:14px;font-weight:600;color:var(--accent-ink)}
+  .page-links a:hover{text-decoration:underline}
   @media(max-width:700px){.pages-grid{grid-template-columns:1fr}}
   /* page header, groups, filters, CTA */
   .proj-hero{padding:96px 0 32px}
@@ -591,12 +596,12 @@
 
       </div>
       <div class="pages-managed reveal">
-        <h3>Facebook pages I manage</h3>
+        <h3>Social pages I manage</h3>
         <p>I plan, design, and post the content for these pages.</p>
         <div class="pages-grid">
           <a class="page-card" href="https://www.facebook.com/ourwritingspace" target="_blank" rel="noopener"><strong>OurSpace</strong><span>Writing platform · 3.1K followers</span></a>
           <a class="page-card" href="https://www.facebook.com/profile.php?id=61565776845102" target="_blank" rel="noopener"><strong>Guardianlovers Stories</strong><span>Author page · 2.2K followers</span></a>
-          <a class="page-card" href="https://www.facebook.com/sikataurora" target="_blank" rel="noopener"><strong>Síkat-Aurora Inc.</strong><span>Youth literacy nonprofit · Baler, Aurora</span></a>
+          <div class="page-card multi"><strong>Síkat-Aurora Inc.</strong><span>Youth-led nonprofit · 5.2K Facebook followers</span><span class="page-links"><a href="https://www.facebook.com/sikataurora" target="_blank" rel="noopener">Facebook ↗</a><a href="https://www.instagram.com/sikataurora" target="_blank" rel="noopener">Instagram ↗</a></span></div>
         </div>
       </div>
     </div>
