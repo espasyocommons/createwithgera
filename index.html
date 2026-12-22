@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gera Guerrero · UI/UX &amp; Graphic Designer</title>
 <meta name="description" content="Gera Guerrero is a UI/UX and graphic designer in the Philippines, designing websites, apps, brands, and graphics that people understand at a glance.">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" href="assets/font/Dreamy Notes Sans.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="/assets/font/Dreamy Notes Sans.otf" as="font" type="font/otf" crossorigin>
 <style>
-  @font-face{font-family:'Dreamy Notes Sans';src:url("assets/font/Dreamy Notes Sans.otf") format('opentype');font-weight:400 700;font-style:normal;font-display:swap}
+  @font-face{font-family:'Dreamy Notes Sans';src:url("/assets/font/Dreamy Notes Sans.otf") format('opentype');font-weight:400 700;font-style:normal;font-display:swap}
   :root{
     --black:#000000;--ink:#111111;--grey:#666666;--grey-2:#999999;--grey-mute:#6E6E6E;
     --line:#E6E6E6;--line-2:#F0F0F0;--white:#FFFFFF;--off:#F7F7F7;
@@ -64,7 +64,7 @@
   .hero{position:relative;min-height:calc(100vh - 57px);display:flex;align-items:center;justify-content:center;padding:80px 0;text-align:center;overflow:hidden;background:radial-gradient(120% 90% at 50% -10%,var(--off) 0%,var(--white) 42%,var(--white) 100%)}
   .hero-photo{position:absolute;inset:0;z-index:0;display:none;background:var(--off) center center/cover no-repeat;animation:heroZoom 26s ease-in-out infinite alternate}
   @keyframes heroZoom{0%{transform:scale(1)}100%{transform:scale(1.05)}}
-  @media(min-width:760px){.hero-photo{display:block;background-image:url("assets/hero/HERO.webp");background-position:center 32%;background-size:cover}}
+  @media(min-width:760px){.hero-photo{display:block;background-image:url("/assets/hero/HERO.webp");background-position:center 32%;background-size:cover}}
   @media(prefers-reduced-motion:reduce){.hero-photo{animation:none}}
   .hero-wrap{position:relative;z-index:2;padding-bottom:0}
   .eyebrow{font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--pink-ink);margin-bottom:14px;letter-spacing:.01em;text-transform:uppercase}
@@ -245,12 +245,12 @@
 
 <nav>
   <div class="wrap nav-inner">
-    <a href="#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
+    <a href="#top" class="logo"><img src="/assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
       <a href="#top">Home</a>
-      <a href="projects.html#uiux" class="nav-uiux">UI/UX Design</a>
-      <a href="projects.html#graphic" class="nav-graphic">Graphic Design</a>
-      <a href="resume.html">Resume</a>
+      <a href="/projects#uiux" class="nav-uiux">UI/UX Design</a>
+      <a href="/projects#graphic" class="nav-graphic">Graphic Design</a>
+      <a href="/resume">Resume</a>
       <a href="#contact" class="nav-cta">Create</a>
     </div>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
@@ -265,7 +265,7 @@
     <p class="hero-sub reveal">I design websites, apps, brands, and graphics that people understand at a glance and enjoy using.</p>
     <div class="hero-ctas reveal">
       <a href="#contact" class="btn btn-primary">Start a project</a>
-      <a href="projects.html" class="btn btn-outline">See my work</a>
+      <a href="/projects" class="btn btn-outline">See my work</a>
     </div>
   </div>
 </header>
@@ -277,7 +277,7 @@
       <div class="about-photo empty reveal">
         <!-- STEP 1: put your photo file next to this HTML (e.g. a folder "images/").
              STEP 2: set the src below to its path, e.g. src="images/gera.jpg" -->
-        <img src="assets/about-me/gera.webp" alt="Portrait of Gera"
+        <img src="/assets/about-me/gera.webp" alt="Portrait of Gera"
              onload="if(this.getAttribute('src')){this.parentNode.classList.remove('empty')}"
              onerror="this.parentNode.classList.add('empty')">
         <span class="photo-hint">
@@ -310,21 +310,21 @@
       <h2 class="sec-title">Designed for real people.</h2>
       <p class="sec-intro">A few favorites from both sides of my work: interfaces people use every day, and graphics made to be noticed.</p>
     </div>
-    <div class="work-sub reveal"><h3>UI/UX Design</h3><a href="projects.html#uiux" class="link-arrow">All UI/UX projects →</a></div>
+    <div class="work-sub reveal"><h3>UI/UX Design</h3><a href="/projects#uiux" class="link-arrow">All UI/UX projects →</a></div>
     <div class="work-grid reveal">
       <div class="ccard static">
-        <div class="ccard-top device"><span class="ccard-index">01 / 02</span><img src="assets/featured-projects/ourspace.webp" alt="OurSpace product mockup" loading="lazy"></div>
+        <div class="ccard-top device"><span class="ccard-index">01 / 02</span><img src="/assets/featured-projects/ourspace.webp" alt="OurSpace product mockup" loading="lazy"></div>
         <div class="ccard-body">
           <h3>OurSpace Writing Platform</h3>
           <p>Local writers were juggling five apps just to draft a chapter. I designed one calm studio for all of it, and 860 writers joined in the first week.</p>
           <div class="ccard-btns">
-            <a class="ccard-btn primary" href="case-ourspace.html">Read case study</a>
+            <a class="ccard-btn primary" href="/case-ourspace">Read case study</a>
             <a class="ccard-btn ghost" href="https://ourwriting.space/" target="_blank" rel="noopener">Web app ↗</a>
           </div>
         </div>
       </div>
       <div class="ccard static">
-        <div class="ccard-top device"><span class="ccard-index">02 / 02</span><img src="assets/featured-projects/sikat.webp" alt="Síkat-Aurora Inc. website mockup" loading="lazy"></div>
+        <div class="ccard-top device"><span class="ccard-index">02 / 02</span><img src="/assets/featured-projects/sikat.webp" alt="Síkat-Aurora Inc. website mockup" loading="lazy"></div>
         <div class="ccard-body">
           <h3>Síkat-Aurora Inc.</h3>
           <p>A youth literacy nonprofit in Baler, Aurora. I organized the site around three clear ways to help: volunteer, donate, or sponsor.</p>
@@ -334,16 +334,16 @@
         </div>
       </div>
     </div>
-    <div class="work-sub reveal"><h3>Graphic Design</h3><a href="projects.html#graphic" class="link-arrow">All graphic projects →</a></div>
+    <div class="work-sub reveal"><h3>Graphic Design</h3><a href="/projects#graphic" class="link-arrow">All graphic projects →</a></div>
     <div class="gfx-grid reveal">
-      <a class="gcard" href="projects.html#social-media-content"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-icare-families.jpg" alt="ICARE Families Instagram post" loading="lazy" decoding="async"></span><span class="gcard-title">ICARE Families · Social Media</span></a>
-      <a class="gcard" href="projects.html#branding"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-roebs-cup.jpg" alt="Roeb's Cup cafe branding" loading="lazy" decoding="async"></span><span class="gcard-title">Roeb's Cup · Branding</span></a>
-      <a class="gcard" href="projects.html#event-graphics"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-baysinn.jpg" alt="Bay's Inn festival graphics" loading="lazy" decoding="async"></span><span class="gcard-title">Bay's Inn Festival · Events</span></a>
-      <a class="gcard" href="projects.html#invitations"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-wedding.jpg" alt="Wedding invitation suite" loading="lazy" decoding="async"></span><span class="gcard-title">Wedding Invitation Suite</span></a>
-      <a class="gcard" href="projects.html#ecommerce-promotion"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-urbantech.jpg" alt="Urbantech product ad" loading="lazy" decoding="async"></span><span class="gcard-title">Urbantech · E-commerce Ads</span></a>
-      <a class="gcard" href="projects.html#book-covers"><span class="gcard-img"><img src="assets/graphic-designs/covers/home-bookcovers.jpg" alt="Novel covers by guardianlovers" loading="lazy" decoding="async"></span><span class="gcard-title">Novel Covers · Typography</span></a>
+      <a class="gcard" href="/projects#social-media-content"><span class="gcard-img"><img src="/assets/graphic-designs/covers/home-icare-families.jpg" alt="ICARE Families Instagram post" loading="lazy" decoding="async"></span><span class="gcard-title">ICARE Families · Social Media</span></a>
+      <a class="gcard" href="/projects#branding"><span class="gcard-img"><img src="/assets/graphic-designs/covers/home-roebs-cup.jpg" alt="Roeb's Cup cafe branding" loading="lazy" decoding="async"></span><span class="gcard-title">Roeb's Cup · Branding</span></a>
+      <a class="gcard" href="/projects#event-graphics"><span class="gcard-img"><img src="/assets/graphic-designs/covers/home-baysinn.jpg" alt="Bay's Inn festival graphics" loading="lazy" decoding="async"></span><span class="gcard-title">Bay's Inn Festival · Events</span></a>
+      <a class="gcard" href="/projects#invitations"><span class="gcard-img"><img src="/assets/graphic-designs/covers/home-wedding.jpg" alt="Wedding invitation suite" loading="lazy" decoding="async"></span><span class="gcard-title">Wedding Invitation Suite</span></a>
+      <a class="gcard" href="/projects#ecommerce-promotion"><span class="gcard-img"><img src="/assets/graphic-designs/covers/home-urbantech.jpg" alt="Urbantech product ad" loading="lazy" decoding="async"></span><span class="gcard-title">Urbantech · E-commerce Ads</span></a>
+      <a class="gcard" href="/projects#book-covers"><span class="gcard-img"><img src="/assets/graphic-designs/covers/home-bookcovers.jpg" alt="Novel covers by guardianlovers" loading="lazy" decoding="async"></span><span class="gcard-title">Novel Covers · Typography</span></a>
     </div>
-    <div class="work-more reveal"><a href="projects.html" class="btn btn-outline">See all projects</a></div>
+    <div class="work-more reveal"><a href="/projects" class="btn btn-outline">See all projects</a></div>
   </div>
 </section>
 
@@ -441,10 +441,10 @@
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand"><a href="#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
+      <div class="foot-brand"><a href="#top" class="logo"><img src="/assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
       <div class="foot-links">
-        <div class="foot-col"><h5>Navigate</h5><a href="#about">About</a><a href="projects.html">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
-        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="foot-col"><h5>Navigate</h5><a href="#about">About</a><a href="/projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+        <div class="foot-col"><h5>Elsewhere</h5><a href="/resume">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
   </div>

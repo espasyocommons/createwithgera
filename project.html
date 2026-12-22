@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Project · Gera Guerrero</title>
 <meta name="description" content="UI/UX and graphic design work by Gera Guerrero: websites, apps, dashboards, brand identities, logos, campaign graphics, and invitations.">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" href="assets/font/Dreamy Notes Sans.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="/assets/font/Dreamy Notes Sans.otf" as="font" type="font/otf" crossorigin>
 <style>
-  @font-face{font-family:'Dreamy Notes Sans';src:url("assets/font/Dreamy Notes Sans.otf") format('opentype');font-weight:400 700;font-style:normal;font-display:swap}
+  @font-face{font-family:'Dreamy Notes Sans';src:url("/assets/font/Dreamy Notes Sans.otf") format('opentype');font-weight:400 700;font-style:normal;font-display:swap}
   :root{
     --black:#000000;--ink:#111111;--grey:#666666;--grey-2:#999999;--grey-mute:#6E6E6E;
     --line:#E6E6E6;--line-2:#F0F0F0;--white:#FFFFFF;--off:#F7F7F7;
@@ -316,13 +316,13 @@
 
 <nav>
   <div class="wrap nav-inner">
-    <a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
+    <a href="/#top" class="logo"><img src="/assets/logo.svg" alt="" class="logo-mark">Create with Gera</a>
     <div class="nav-links" id="navLinks">
-      <a href="index.html#top">Home</a>
-      <a href="projects.html#uiux" class="nav-uiux">UI/UX Design</a>
-      <a href="projects.html#graphic" class="nav-graphic">Graphic Design</a>
-      <a href="resume.html">Resume</a>
-      <a href="index.html#contact" class="nav-cta">Create</a>
+      <a href="/#top">Home</a>
+      <a href="/projects#uiux" class="nav-uiux">UI/UX Design</a>
+      <a href="/projects#graphic" class="nav-graphic">Graphic Design</a>
+      <a href="/resume">Resume</a>
+      <a href="/#contact" class="nav-cta">Create</a>
     </div>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
   </div>
@@ -331,7 +331,7 @@
 <main id="main">
 <section class="gp">
   <div class="wrap">
-    <a class="gp-back" id="gpBack" href="projects.html">← Back to projects</a>
+    <a class="gp-back" id="gpBack" href="/projects">← Back to projects</a>
     <h1 class="gp-title" id="gpTitle">Project</h1>
     <p class="gp-role" id="gpRole"></p>
     <p class="gp-desc" id="gpDesc"></p>
@@ -344,10 +344,10 @@
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-brand"><a href="index.html#top" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
+      <div class="foot-brand"><a href="/#top" class="logo"><img src="/assets/logo.svg" alt="" class="logo-mark">Create with Gera</a><p>UI/UX &amp; Graphic Designer. Designing clear websites, apps, brands, and graphics for businesses and the people who use them.</p></div>
       <div class="foot-links">
-        <div class="foot-col"><h5>Navigate</h5><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a></div>
-        <div class="foot-col"><h5>Elsewhere</h5><a href="resume.html">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="foot-col"><h5>Navigate</h5><a href="/#about">About</a><a href="/projects">Projects</a><a href="/#services">Services</a><a href="/#contact">Contact</a></div>
+        <div class="foot-col"><h5>Elsewhere</h5><a href="/resume">Resume</a><a href="https://www.facebook.com/reigndaIe" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/reighndale" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/createwithgera" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </div>
   </div>
@@ -535,13 +535,13 @@
 <script>
 (async function(){
   const slug=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  const want=new URLSearchParams(location.search).get('p')||'';
-  const doc=new DOMParser().parseFromString(await (await fetch('projects.html')).text(),'text/html');
+  const want=(location.pathname.match(/\/project\/([^/]+)/)||[])[1]||new URLSearchParams(location.search).get('p')||'';
+  const doc=new DOMParser().parseFromString(await (await fetch('/projects.html')).text(),'text/html');
   const e=[...doc.querySelectorAll('.proj-entry')].find(x=>x.dataset.slug===want);
   const $=id=>document.getElementById(id);
   if(!e){$('gpTitle').textContent='Project not found';return}
   const g=e.dataset.group;
-  $('gpBack').href='projects.html#'+g;$('gpBack').textContent='← Back to '+(g==='uiux'?'UI/UX Design':'Graphic Design');
+  $('gpBack').href='/projects#'+g;$('gpBack').textContent='← Back to '+(g==='uiux'?'UI/UX Design':'Graphic Design');
   document.querySelectorAll('.nav-uiux,.nav-graphic').forEach(a=>a.classList.toggle('active',a.classList.contains('nav-'+g)));
   const title=e.querySelector('h3').textContent.trim();
   $('gpTitle').textContent=title;document.title=title+' · Gera Guerrero';
