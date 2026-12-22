@@ -545,7 +545,9 @@
   document.querySelectorAll('.nav-uiux,.nav-graphic').forEach(a=>a.classList.toggle('active',a.classList.contains('nav-'+g)));
   const title=e.querySelector('h3').textContent.trim();
   $('gpTitle').textContent=title;document.title=title+' · Gera Guerrero';
-  const role=e.querySelector('.proj-role');if(role)$('gpRole').textContent=role.textContent;else $('gpRole').remove();
+  const role=e.querySelector('.proj-role'),yr=(e.querySelector('.proj-badge')?.textContent||'').match(/\d{4}(–\d{4})?/);
+  const meta=[role?role.textContent.trim():'',yr?yr[0]:''].filter(Boolean).join(' · ');
+  if(meta)$('gpRole').textContent=meta;else $('gpRole').remove();
   const d=e.querySelector('.proj-block p');if(d)$('gpDesc').innerHTML=d.innerHTML;
   e.querySelectorAll('.proj-links a').forEach(a=>{const c=a.cloneNode(true);$('gpLinks').appendChild(c)});
   const m=e.querySelector('.proj-media');let imgs=[];
