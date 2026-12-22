@@ -278,13 +278,14 @@
   .gp{padding:56px 0 96px}
   .gp-back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--grey);margin-bottom:12px}
   .gp-back:hover{color:var(--ink)}
-  .gp-title{font-family:var(--hand);font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700;line-height:1;color:var(--black);margin-bottom:12px}
+  .gp-title{font-family:var(--hand);font-size:clamp(2.2rem,4vw,3.2rem);font-weight:700;line-height:1.05;text-wrap:balance;color:var(--black);margin-bottom:12px}
   .gp-role{font-size:15px;font-weight:600;color:var(--accent-ink);margin-bottom:10px}
   .gp-desc{font-size:1.1rem;color:var(--grey);line-height:1.55;margin-bottom:20px}
   .gp-links{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
   .gp-links:empty{display:none}
-  .gp-gallery{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  .gp-gallery{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:24px;align-items:start}
   .gp-gallery figure{margin:0}
+  .gp-gallery figure.wide{grid-column:1/-1}
   .gp-gallery img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);background:var(--off)}
   @media(max-width:700px){.gp-gallery{grid-template-columns:1fr}}
   .gp-car{position:relative}
@@ -557,6 +558,7 @@
     if(!Array.isArray(src))return '<figure><img src="'+src+'" alt="'+a+'" loading="'+lz+'" decoding="async"></figure>';
     return '<figure class="gp-car" aria-roledescription="carousel" aria-label="'+a+', '+src.length+' slides"><div class="gp-track" tabindex="0">'+src.map((s,j)=>'<img src="'+s+'" alt="'+a+', slide '+(j+1)+' of '+src.length+'" loading="'+(j?'lazy':lz)+'" decoding="async">').join('')+'</div><button type="button" class="gp-arrow prev" aria-label="Previous slide">‹</button><button type="button" class="gp-arrow next" aria-label="Next slide">›</button><div class="gp-dots">'+src.map((_,j)=>'<span'+(j?'':' class="on"')+'></span>').join('')+'</div></figure>';
   }).join('');
+  document.querySelectorAll('#gpGallery > figure:not(.gp-car) img').forEach(im=>{const f=()=>{if(im.naturalWidth/im.naturalHeight>1.3)im.parentNode.classList.add('wide')};im.complete?f():im.addEventListener('load',f)});
   document.querySelectorAll('.gp-car').forEach(c=>{
     const t=c.querySelector('.gp-track'),dots=[...c.querySelectorAll('.gp-dots span')];
     const go=d=>t.scrollBy({left:d*t.clientWidth,behavior:'smooth'});
