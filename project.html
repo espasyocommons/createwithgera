@@ -287,6 +287,7 @@
   .gp-gallery figure{margin:0}
   .gp-gallery figure.wide{grid-column:1/-1}
   .gp-gallery img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);background:var(--off)}
+  @media(min-width:901px){.gp-gallery.three-up{grid-template-columns:repeat(3,1fr)}}
   @media(max-width:700px){.gp-gallery{grid-template-columns:1fr}}
   .gp-car{position:relative}
   .gp-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:14px;border:1px solid var(--line);background:var(--off)}
@@ -555,6 +556,7 @@
   if(!imgs.length)imgs=[m.querySelector('img').getAttribute('src')];
   const alt=m.querySelector('img').getAttribute('alt')||title;
   const esc=s=>s.replace(/"/g,'&quot;');
+  $('gpGallery').classList.toggle('three-up',want==='novel-covers-guardianlovers');
   $('gpGallery').innerHTML=imgs.map((src,i)=>{
     const lz=i<2?'eager':'lazy',a=esc(alt)+' ('+(i+1)+' of '+imgs.length+')';
     if(!Array.isArray(src))return '<figure><img src="'+src+'" alt="'+a+'" loading="'+lz+'" decoding="async"></figure>';
